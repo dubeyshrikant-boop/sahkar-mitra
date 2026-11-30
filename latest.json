@@ -8,11 +8,11 @@
   "sha256": "77ec23d01a7ac56d67c5b3fd0cc0330b6122210e07cc45b27932ea3c09a7c510"
  },
  "griha": {
-  "version": "7.8",
-  "date": "2026-11-28",
-  "notes": "पैसे भरणे — Boffin Meta LLP च्या चालू खात्यात NEFT / IMPS / RTGS; उठावदार बटणे; दुरुस्त्या (LAN जोडणी, टाइप करताना रकाना पुसला जात नाही).",
+  "version": "7.9",
+  "date": "2026-11-30",
+  "notes": "सहकार लक्ष्मी 7.9 — 🏗 विशेष प्रकल्प वर्गणी (मोठी दुरुस्ती: सभेचा ठराव, चटई क्षेत्रानुसार हिस्सा, मागणी पत्रे); सुरुवातीच्या शिल्लका तयारीतच; नवीन संस्थेत थकबाकी व्याज सभेचा दर लिहिल्यावरच; मोबाईलवर नीट; मार्गदर्शिकेत नवीन प्रकरणे.",
   "url": "https://github.com/dubeyshrikant-boop/sahkar-mitra/raw/grihamitra-download/GrihaMitra_Setup.exe",
-  "sha256": "7f242d7934f0dc546fbdd8ed707d21b171677e248e54fad79872c7e217320f8e"
+  "sha256": "d69bedbc6489aa06cf094837affc8d68f8ad18f7589b59cc7192cefd8d315562"
  },
  "owners": {
   "v": 1,
@@ -31,9 +31,9 @@
   "url": "https://script.google.com/macros/s/AKfycbwPXvCSZpcloVgYNGv3tuvYs_tb4paDSmcu7UzdwSS_y2VGwvuNBbBUFw80LC2UOjJZ/exec"
  },
  "jagdish": {
-  "version": "1.0.5",
-  "date": "2026-11-28",
-  "notes": "सहकार जगदीश 1.0.5 — पहिल्या पानावर सहकार जगदीश चे नाव; एकाच संगणकावर स्वतंत्र login; Word तक्ते एकाच रुंदीचे.",
+  "version": "1.1",
+  "date": "2026-11-30",
+  "notes": "सहकार जगदीश 1.1 — 📈 मासिक वसुली उद्दिष्ट (प्रतिनिधीनिहाय, मंडळ अहवालात); 💬 WhatsApp स्मरण मोहीम; फोनवरील भेट पानात GPS बटण; मोबाईलवर सर्व याद्या कार्ड स्वरूपात.",
   "url": "https://github.com/dubeyshrikant-boop/sahkar-mitra/raw/jagdish-download/SahkarJagdish_Download.exe"
  },
  "shri": {
