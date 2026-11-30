@@ -1,11 +1,11 @@
 {
  "sahkar": {
-  "version": "9.7.1",
-  "date": "2026-11-28",
-  "notes": "सहकार मित्र 9.7.1 — सर्व पत्रकांचे तक्ते एकाच रुंदीचे; शाखानिहाय पत्रके पुन्हा दिल्यास दुप्पट होत नाहीत; एकाच Excel मधील प्रत्येक शाखा पेटीत वेगळी; मालक कक्षात चारही उत्पादने व «🎁 डेमो व सदस्यता» व्हिडिओ; मित्र व श्री एकाच संगणकावर स्वतंत्र login. लेखापरीक्षण अहवाल «सहकार श्री» मध्ये.",
+  "version": "9.8",
+  "date": "2026-11-30",
+  "notes": "सहकार मित्र 9.8 — ⏰ ठेव परिपक्वता आठवण (WhatsApp / पत्र / Excel); सराव संस्थेत नमुना बँक व शाखा फाइली — BRS ते पेटी मदतीशिवाय; मुख्य पान संस्थेच्या शब्दांत; 🪔 जगदीश मध्ये मासिक वसुली उद्दिष्ट व WhatsApp स्मरण मोहीम.",
   "url": "",
   "manifest": "https://raw.githubusercontent.com/dubeyshrikant-boop/sahkar-mitra/sahkarmitra-download/manifest.json",
-  "sha256": "77ec23d01a7ac56d67c5b3fd0cc0330b6122210e07cc45b27932ea3c09a7c510"
+  "sha256": "48d84aa5536d52b248461444540e2f60ef1115c185c9e54525c5987c8d0ea10a"
  },
  "griha": {
   "version": "7.9",
@@ -37,9 +37,9 @@
   "url": "https://github.com/dubeyshrikant-boop/sahkar-mitra/raw/jagdish-download/SahkarJagdish_Download.exe"
  },
  "shri": {
-  "version": "1.0.1",
-  "date": "2026-11-28",
-  "notes": "सहकार श्री 1.0.1 — तक्ते एकाच रुंदीचे; पेटी पुन्हा आयात केल्यास शाखा दुप्पट होत नाहीत; BRS नेहमी वर्षअखेरचे; पहिल्या पानावर सहकार श्री चे नाव.",
+  "version": "1.1",
+  "date": "2026-11-30",
+  "notes": "सहकार श्री 1.1 — ⚖ मागील वर्ष ⇄ चालू वर्ष विश्लेषणात्मक तुलना (मसुद्याचे मुद्दे, कार्यपत्र Word / Excel); अहवाल अंतिम केल्यावर थेट «📦 अंतिम संच»; सादरीकरणपूर्व तपासणीत «कारण कोरे» ओळ; मराठी व आकडे दुरुस्त्या.",
   "url": "https://github.com/dubeyshrikant-boop/sahkar-mitra/raw/shri-download/SahkarShri_Download.exe"
  }
 }
