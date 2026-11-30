@@ -1,0 +1,14 @@
+{
+ "product": "sahkar",
+ "version": "7.9",
+ "file": "GrihaMitra_Setup.exe",
+ "size": 58450860,
+ "sha256": "d69bedbc6489aa06cf094837affc8d68f8ad18f7589b59cc7192cefd8d315562",
+ "parts": [
+  {
+   "name": "GrihaMitra_Setup.exe",
+   "size": 58450860,
+   "sha256": "d69bedbc6489aa06cf094837affc8d68f8ad18f7589b59cc7192cefd8d315562"
+  }
+ ]
+}
