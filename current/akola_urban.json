@@ -16,17 +16,34 @@
  "scheduled": true,
  "rbi_directions": "",
  "content_hash": "0991d4acb9054590",
- "page_hash": "882c14508fceaa0d",
+ "page_hash": "5ab3d1933bb4907e",
  "effective_from": "2026-03-01",
- "last_checked": "2026-12-07T02:13:24Z",
+ "last_checked": "2026-12-07T09:50:14Z",
  "last_changed": "2026-12-05T06:05:59Z",
- "last_good_fetch": "2026-12-05T06:05:59Z",
+ "last_good_fetch": "2026-12-07T09:50:14Z",
  "source_date": "",
- "stale_since": "2026-12-06T04:35:46Z",
- "fail_count": 3,
- "last_error": "fetch failed: HTTP 403",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Saving Deposit (Half yearly Compounded)",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "Saving Deposit Plus Scheme",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "Saving Deposit Gold Scheme (This Scheme is closed on Dt. 20.12.2019 but existing account rate will be)",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "Tax Benefit Term Deposit Scheme",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 12,
  "rows": [
   {
@@ -48,7 +65,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -69,7 +86,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -90,7 +107,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -111,7 +128,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -132,7 +149,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -153,7 +170,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -174,7 +191,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -195,7 +212,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -216,7 +233,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -237,7 +254,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -258,7 +275,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_urban",
@@ -279,7 +296,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "0991d4acb9054590",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ]
 }

@@ -16,15 +16,15 @@
  "scheduled": null,
  "rbi_directions": "",
  "content_hash": "e1781c18369f969a",
- "page_hash": "03cb9cf76798d73a",
+ "page_hash": "bf6205440ee01a1d",
  "effective_from": "2026-11-10",
- "last_checked": "2026-12-07T02:13:24Z",
+ "last_checked": "2026-12-07T09:50:14Z",
  "last_changed": "2026-12-04T21:35:52Z",
- "last_good_fetch": "2026-12-06T08:51:48Z",
+ "last_good_fetch": "2026-12-07T09:50:14Z",
  "source_date": "",
- "stale_since": "2026-12-07T02:13:24Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ReadTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
  "skipped": [],
  "row_count": 30,
@@ -48,7 +48,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -69,7 +69,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -90,7 +90,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -111,7 +111,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -132,7 +132,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -153,7 +153,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -174,7 +174,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -195,7 +195,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -216,7 +216,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -237,7 +237,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -258,7 +258,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -279,7 +279,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -300,7 +300,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -321,7 +321,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -342,7 +342,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -363,7 +363,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -384,7 +384,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -405,7 +405,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -426,7 +426,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -447,7 +447,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -468,7 +468,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -489,7 +489,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -510,7 +510,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -531,7 +531,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -552,7 +552,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -573,7 +573,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -594,7 +594,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -615,7 +615,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -636,7 +636,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -657,7 +657,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "e1781c18369f969a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ]
 }
