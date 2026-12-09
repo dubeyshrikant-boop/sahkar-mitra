@@ -8,15 +8,23 @@
  "kind": "html",
  "senior_note": "Resident Indian Senior Citizens: additional 0.50% p.a. for maturity slabs of 91 days and above, deposits up to Rs. 5 crore (bank page).",
  "note": "",
- "content_hash": "c1a2c99760fc9d00",
- "page_hash": "0a02078c8bdb72ef",
- "effective_from": "2026-09-14",
- "last_checked": "2026-12-09T19:56:22Z",
- "last_changed": "2026-12-04T21:35:52Z",
- "last_good_fetch": "2026-12-04T21:35:52Z",
- "stale_since": "2026-12-05T05:18:36Z",
- "fail_count": 9,
- "last_error": "Above 2 years to 3 years (general): big change 5.25 → 6.35; Above 3 years to 5 years (general): big change 5.0 → 6.25; Above 5 years (general): big change 5.0 → 6.15",
+ "source_kind": "bank",
+ "source_name": "",
+ "bank_url": "",
+ "warn": "",
+ "multi_state": false,
+ "scheduled": null,
+ "rbi_directions": "",
+ "content_hash": "3408b52ce00d6814",
+ "page_hash": "404c555abecf1d69",
+ "effective_from": "2026-12-05",
+ "last_checked": "2026-12-09T20:37:31Z",
+ "last_changed": "2026-12-09T20:25:19Z",
+ "last_good_fetch": "2026-12-09T20:37:31Z",
+ "source_date": "",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
  "skipped": [],
  "row_count": 14,
@@ -34,13 +42,13 @@
    "tenor_max_days": 30,
    "tenor_text": "7- 30 days",
    "rate": 2.6,
-   "effective_from": "2026-09-14",
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -55,13 +63,13 @@
    "tenor_max_days": 45,
    "tenor_text": "31-45 days",
    "rate": 2.75,
-   "effective_from": "2026-09-14",
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -76,13 +84,13 @@
    "tenor_max_days": 90,
    "tenor_text": "46-90 days",
    "rate": 3.75,
-   "effective_from": "2026-09-14",
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -97,13 +105,13 @@
    "tenor_max_days": 119,
    "tenor_text": "91-119 days",
    "rate": 4.0,
-   "effective_from": "2026-09-14",
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -118,13 +126,13 @@
    "tenor_max_days": 180,
    "tenor_text": "120-180 days",
    "rate": 4.75,
-   "effective_from": "2026-09-14",
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -138,14 +146,14 @@
    "tenor_min_days": 181,
    "tenor_max_days": 270,
    "tenor_text": "181 - 270 days",
-   "rate": 5.0,
-   "effective_from": "2026-09-14",
+   "rate": 5.5,
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -159,14 +167,14 @@
    "tenor_min_days": 271,
    "tenor_max_days": 364,
    "tenor_text": "271 - 364 days",
-   "rate": 5.25,
-   "effective_from": "2026-09-14",
+   "rate": 5.75,
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -181,13 +189,13 @@
    "tenor_max_days": 365,
    "tenor_text": "365 days/ One Year",
    "rate": 6.4,
-   "effective_from": "2026-09-14",
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -201,14 +209,14 @@
    "tenor_min_days": 366,
    "tenor_max_days": 730,
    "tenor_text": "Above 1 year to 2 years",
-   "rate": 6.15,
-   "effective_from": "2026-09-14",
+   "rate": 6.35,
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -222,14 +230,14 @@
    "tenor_min_days": 731,
    "tenor_max_days": 1095,
    "tenor_text": "Above 2 years to 3 years",
-   "rate": 5.25,
-   "effective_from": "2026-09-14",
+   "rate": 6.35,
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -243,14 +251,14 @@
    "tenor_min_days": 1096,
    "tenor_max_days": 1825,
    "tenor_text": "Above 3 years to 5 years",
-   "rate": 5.0,
-   "effective_from": "2026-09-14",
+   "rate": 6.25,
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -264,14 +272,14 @@
    "tenor_min_days": 1826,
    "tenor_max_days": null,
    "tenor_text": "Above 5 years",
-   "rate": 5.0,
-   "effective_from": "2026-09-14",
+   "rate": 6.15,
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -285,14 +293,14 @@
    "tenor_min_days": 400,
    "tenor_max_days": 400,
    "tenor_text": "400 days",
-   "rate": 6.65,
-   "effective_from": "2026-09-14",
+   "rate": 6.85,
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "bom",
@@ -307,26 +315,14 @@
    "tenor_max_days": 1777,
    "tenor_text": "1777 days (Green Deposit)",
    "rate": 6.05,
-   "effective_from": "2026-09-14",
+   "effective_from": "2026-12-05",
    "source_url": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "c1a2c99760fc9d00",
+   "fetched_at": "2026-12-09T20:25:19Z",
+   "content_hash": "3408b52ce00d6814",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
- "source_kind": "bank",
- "source_name": "",
- "bank_url": "",
- "warn": "",
- "multi_state": false,
- "scheduled": null,
- "rbi_directions": "",
- "held": {
-  "hash": "3408b52ce00d6814",
-  "days": 1,
-  "first": "2026-12-09",
-  "last": "2026-12-09"
- }
+ "layout": "322fd4f25741f42b"
 }
