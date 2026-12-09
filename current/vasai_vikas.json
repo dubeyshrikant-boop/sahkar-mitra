@@ -18,23 +18,15 @@
  "content_hash": "6b3ec25665600d41",
  "page_hash": "0c3dfb9f9975e5d1",
  "effective_from": "2025-12-18",
- "last_checked": "2026-12-07T09:50:14Z",
+ "last_checked": "2026-12-08T11:52:30Z",
  "last_changed": "2026-12-05T05:18:36Z",
  "last_good_fetch": "2026-12-07T09:50:14Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
- "warnings": [
-  "general: no rate printed for 548–548 days",
-  "senior: no rate printed for 548–548 days"
- ],
- "skipped": [
-  {
-   "tenor_text": "Above 60 Months (Vasai Vikas Tax Saving Scheme)",
-   "reason": "excluded by config"
-  }
- ],
+ "stale_since": "2026-12-08T11:52:30Z",
+ "fail_count": 1,
+ "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "warnings": [],
+ "skipped": [],
  "row_count": 20,
  "rows": [
   {
@@ -56,7 +48,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -77,7 +69,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -98,7 +90,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -119,7 +111,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -140,7 +132,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -161,7 +153,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -182,7 +174,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -203,7 +195,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -224,7 +216,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -245,7 +237,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -266,7 +258,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -287,7 +279,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -308,7 +300,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -329,7 +321,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -350,7 +342,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -371,7 +363,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -392,7 +384,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -413,7 +405,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -434,7 +426,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vasai_vikas",
@@ -455,7 +447,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "6b3ec25665600d41",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ]
 }
