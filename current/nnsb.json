@@ -18,9 +18,9 @@
  "content_hash": "df1a5154bdcbf82c",
  "page_hash": "2ad456e4e2cec57c",
  "effective_from": "",
- "last_checked": "2026-12-08T11:52:30Z",
+ "last_checked": "2026-12-09T12:45:51Z",
  "last_changed": "2026-12-05T05:18:36Z",
- "last_good_fetch": "2026-12-08T11:52:30Z",
+ "last_good_fetch": "2026-12-09T12:45:51Z",
  "source_date": "",
  "stale_since": "",
  "fail_count": 0,
@@ -157,5 +157,6 @@
    "read_by": "parser",
    "status": "published"
   }
- ]
+ ],
+ "layout": "ea2e11ae22167d22"
 }

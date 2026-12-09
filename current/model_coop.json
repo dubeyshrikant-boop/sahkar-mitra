@@ -16,11 +16,11 @@
  "scheduled": true,
  "rbi_directions": "",
  "content_hash": "3576985f118d3a8a",
- "page_hash": "cab775a8b374730f",
+ "page_hash": "e24ce2d5296af5e6",
  "effective_from": "2026-09-01",
- "last_checked": "2026-12-08T11:52:30Z",
+ "last_checked": "2026-12-09T12:45:51Z",
  "last_changed": "2026-12-05T06:05:59Z",
- "last_good_fetch": "2026-12-08T11:52:30Z",
+ "last_good_fetch": "2026-12-09T12:45:51Z",
  "source_date": "",
  "stale_since": "",
  "fail_count": 0,
@@ -323,5 +323,6 @@
    "read_by": "parser",
    "status": "published"
   }
- ]
+ ],
+ "layout": "fab2e852d323b6ee"
 }
