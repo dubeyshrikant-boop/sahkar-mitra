@@ -1,0 +1,19 @@
+{
+ "product": "sahkar",
+ "version": "1.2",
+ "file": "SahkarJagdish_Setup.exe",
+ "size": 130914435,
+ "sha256": "b2076b74909e0fbca97e1840e60986f7a02475c258decd640d32f75be24652a4",
+ "parts": [
+  {
+   "name": "SahkarJagdish_Setup.exe.001",
+   "size": 95000000,
+   "sha256": "9a2ea0e3f31b8163131f439fb82fd8dc814713134567e5bc49cfefb677c27ae2"
+  },
+  {
+   "name": "SahkarJagdish_Setup.exe.002",
+   "size": 35914435,
+   "sha256": "a8bc96907011f9b9756cb9c1f2a85b6a8240c5870d348c357e879e13226c6f74"
+  }
+ ]
+}
