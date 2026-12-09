@@ -1,0 +1,39 @@
+{
+ "product": "sahkar",
+ "version": "9.10",
+ "file": "SahkarMitra_Setup.exe",
+ "size": 557005963,
+ "sha256": "7d3a04e14efd409a1e32c10637bf619b7f32a6dcfef5dcd25ce07db86783b7a0",
+ "parts": [
+  {
+   "name": "SahkarMitra_Setup.exe.001",
+   "size": 95000000,
+   "sha256": "e234c79625046d75dabdc4b63164542755e6db2ffb3b6437dbe698bb2a3f1052"
+  },
+  {
+   "name": "SahkarMitra_Setup.exe.002",
+   "size": 95000000,
+   "sha256": "f950e65f6309846c7eba6694c6dcf2051a51151ae7da426cd7204bc300a804d2"
+  },
+  {
+   "name": "SahkarMitra_Setup.exe.003",
+   "size": 95000000,
+   "sha256": "c71725f54a1a2de1695db6955709dc5e8a5d66b797b7f618ba39ef7ba473f365"
+  },
+  {
+   "name": "SahkarMitra_Setup.exe.004",
+   "size": 95000000,
+   "sha256": "de3eca5792da478d2d62dc148e67fdec81c683cfe368f376fc83daa6930fd6af"
+  },
+  {
+   "name": "SahkarMitra_Setup.exe.005",
+   "size": 95000000,
+   "sha256": "3fa305a5a443baef20be617ff5be4f624cace40658cc143b160867e417b55f1b"
+  },
+  {
+   "name": "SahkarMitra_Setup.exe.006",
+   "size": 82005963,
+   "sha256": "510683f708008a28dd7e00e92d7ba17432d8fede35a0945414ffe68d69d8e148"
+  }
+ ]
+}
