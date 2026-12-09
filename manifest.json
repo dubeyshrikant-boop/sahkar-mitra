@@ -1,0 +1,39 @@
+{
+ "product": "sahkar",
+ "version": "1.3",
+ "file": "SahkarShri_Setup.exe",
+ "size": 564463415,
+ "sha256": "67ac4eac6fbc469823ffcdbd195d3de53214797fe01210783f09e14053c94713",
+ "parts": [
+  {
+   "name": "SahkarShri_Setup.exe.001",
+   "size": 95000000,
+   "sha256": "3aac71474c471ddc0110a51bb5b107992e1d42f159f0425c327560cab4695952"
+  },
+  {
+   "name": "SahkarShri_Setup.exe.002",
+   "size": 95000000,
+   "sha256": "ec8a936ad624c2b228650fb345006ba5dd9ccf0334cc58b0f90b17ea599dd046"
+  },
+  {
+   "name": "SahkarShri_Setup.exe.003",
+   "size": 95000000,
+   "sha256": "f7755514b2c1d86f88f2347cdfae28459b30a2eac6b471ea961bb499aa7ab585"
+  },
+  {
+   "name": "SahkarShri_Setup.exe.004",
+   "size": 95000000,
+   "sha256": "78dc4fe792199271be63701caa87e8c880039b4984c6a364073a1875ba1bc8fc"
+  },
+  {
+   "name": "SahkarShri_Setup.exe.005",
+   "size": 95000000,
+   "sha256": "212e7bc8161751e08fa2c96f4b2f23a0b670bc1c0620f35ebea4d882c43999b7"
+  },
+  {
+   "name": "SahkarShri_Setup.exe.006",
+   "size": 89463415,
+   "sha256": "941cecd28f0dbc627cbb4801d8f6a39a14b050c3653c4e8a825a51e959017150"
+  }
+ ]
+}
