@@ -16,17 +16,26 @@
  "scheduled": null,
  "rbi_directions": "",
  "content_hash": "36535af598f9207d",
- "page_hash": "140aad6a9b4034c5",
+ "page_hash": "8a08eb37684b2913",
  "effective_from": "2026-11-01",
- "last_checked": "2026-12-09T21:18:02Z",
+ "last_checked": "2026-12-10T14:09:58Z",
  "last_changed": "2026-12-04T21:35:52Z",
- "last_good_fetch": "2026-12-09T12:45:51Z",
+ "last_good_fetch": "2026-12-10T14:09:58Z",
  "source_date": "",
- "stale_since": "2026-12-09T19:56:22Z",
- "fail_count": 4,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Saving Account",
+   "reason": "tenor not readable"
+  },
+  {
+   "tenor_text": "Tax Benefit Deposit Scheme (2016)",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 18,
  "rows": [
   {
@@ -48,7 +57,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -69,7 +78,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -90,7 +99,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -111,7 +120,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -132,7 +141,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -153,7 +162,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -174,7 +183,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -195,7 +204,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -216,7 +225,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -237,7 +246,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -258,7 +267,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -279,7 +288,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -300,7 +309,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -321,7 +330,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -342,7 +351,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -363,7 +372,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -384,7 +393,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "msc",
@@ -405,7 +414,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "36535af598f9207d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "c75c6639be91fd84"
