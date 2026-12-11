@@ -18,17 +18,14 @@
  "content_hash": "075d0bdb80f69a73",
  "page_hash": "f7378035ab3e80f5",
  "effective_from": "2025-08-27",
- "last_checked": "2026-12-09T21:18:02Z",
+ "last_checked": "2026-12-11T16:24:14Z",
  "last_changed": "2026-12-09T19:56:22Z",
  "last_good_fetch": "2026-12-09T21:18:02Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
- "warnings": [
-  "general: no rate printed for 731–759 days",
-  "general: no rate printed for 1096–1124 days"
- ],
+ "stale_since": "2026-12-11T16:24:14Z",
+ "fail_count": 1,
+ "last_error": "fetch failed: robots.txt unreachable: SSLError",
+ "warnings": [],
  "skipped": [],
  "row_count": 12,
  "rows": [
@@ -51,7 +48,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -72,7 +69,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -93,7 +90,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -114,7 +111,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -135,7 +132,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -156,7 +153,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -177,7 +174,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -198,7 +195,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -219,7 +216,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -240,7 +237,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -261,7 +258,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "apna",
@@ -282,7 +279,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "075d0bdb80f69a73",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
  "layout": "31e2e0f1f7f8f776"
