@@ -15,16 +15,16 @@
  "multi_state": false,
  "scheduled": true,
  "rbi_directions": "",
- "content_hash": "db4c83a2c8fc590d",
- "page_hash": "e0cbce427d54a926",
- "effective_from": "2026-12-09",
- "last_checked": "2026-12-11T16:24:14Z",
- "last_changed": "2026-12-09T12:45:51Z",
- "last_good_fetch": "2026-12-09T21:18:02Z",
+ "content_hash": "da8ebc241fc843f2",
+ "page_hash": "a29c6f26ce331c4b",
+ "effective_from": "2026-12-12",
+ "last_checked": "2026-12-12T15:36:11Z",
+ "last_changed": "2026-12-12T15:36:11Z",
+ "last_good_fetch": "2026-12-12T15:36:11Z",
  "source_date": "",
- "stale_since": "2026-12-11T16:24:14Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ReadTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
  "skipped": [],
  "row_count": 29,
@@ -42,13 +42,13 @@
    "tenor_max_days": 14,
    "tenor_text": "7 days to 14 days",
    "rate": 2.0,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -63,13 +63,13 @@
    "tenor_max_days": 30,
    "tenor_text": "15 days to 30 days",
    "rate": 3.0,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -84,13 +84,13 @@
    "tenor_max_days": 45,
    "tenor_text": "31 days to 45 days",
    "rate": 3.5,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -105,13 +105,13 @@
    "tenor_max_days": 60,
    "tenor_text": "46 days to 60 days",
    "rate": 3.75,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -126,13 +126,13 @@
    "tenor_max_days": 90,
    "tenor_text": "61 days to 90 days",
    "rate": 4.25,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -147,13 +147,13 @@
    "tenor_max_days": 181,
    "tenor_text": "91 days to 181 days",
    "rate": 6.0,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -168,13 +168,13 @@
    "tenor_max_days": 273,
    "tenor_text": "182 days to less than 9 months",
    "rate": 6.0,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -189,13 +189,13 @@
    "tenor_max_days": 364,
    "tenor_text": "9 months to less than 12 months",
    "rate": 6.15,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -210,13 +210,13 @@
    "tenor_max_days": 486,
    "tenor_text": "12 months to less than 16 months",
    "rate": 7.0,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -231,13 +231,13 @@
    "tenor_max_days": 487,
    "tenor_text": "16 Months****",
    "rate": 7.1,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -252,13 +252,13 @@
    "tenor_max_days": 739,
    "tenor_text": "Above 16 months to 739 days",
    "rate": 6.85,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -273,13 +273,13 @@
    "tenor_max_days": 1095,
    "tenor_text": "741 Days to 36 months",
    "rate": 6.65,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -294,13 +294,13 @@
    "tenor_max_days": 3650,
    "tenor_text": "Above 36 months to 10 years",
    "rate": 6.75,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -315,13 +315,13 @@
    "tenor_max_days": 14,
    "tenor_text": "7 days to 14 days",
    "rate": 2.0,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -336,13 +336,13 @@
    "tenor_max_days": 30,
    "tenor_text": "15 days to 30 days",
    "rate": 3.0,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -357,13 +357,13 @@
    "tenor_max_days": 45,
    "tenor_text": "31 days to 45 days",
    "rate": 3.5,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -378,13 +378,13 @@
    "tenor_max_days": 60,
    "tenor_text": "46 days to 60 days",
    "rate": 3.75,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -399,13 +399,13 @@
    "tenor_max_days": 90,
    "tenor_text": "61 days to 90 days",
    "rate": 4.25,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -420,13 +420,13 @@
    "tenor_max_days": 181,
    "tenor_text": "91 days to 181 days",
    "rate": 6.5,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -441,13 +441,13 @@
    "tenor_max_days": 273,
    "tenor_text": "182 days to less than 9 months",
    "rate": 6.5,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -462,13 +462,13 @@
    "tenor_max_days": 364,
    "tenor_text": "9 months to less than 12 months",
    "rate": 6.85,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -483,13 +483,13 @@
    "tenor_max_days": 486,
    "tenor_text": "12 months to less than 16 months",
    "rate": 7.1,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -504,13 +504,13 @@
    "tenor_max_days": 487,
    "tenor_text": "16 Months****",
    "rate": 7.3,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -525,13 +525,13 @@
    "tenor_max_days": 730,
    "tenor_text": "Above 16 months to 24 months",
    "rate": 7.05,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -546,13 +546,13 @@
    "tenor_max_days": 774,
    "tenor_text": "Above 24 months to 774 days",
    "rate": 7.1,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -567,13 +567,13 @@
    "tenor_max_days": 1095,
    "tenor_text": "776 days to 36 months",
    "rate": 7.1,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -588,13 +588,13 @@
    "tenor_max_days": 3650,
    "tenor_text": "Above 36 months to 10 years",
    "rate": 7.15,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -609,13 +609,13 @@
    "tenor_max_days": 740,
    "tenor_text": "740 Days*",
    "rate": 7.4,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cosmos",
@@ -630,13 +630,13 @@
    "tenor_max_days": 775,
    "tenor_text": "775 days*",
    "rate": 7.75,
-   "effective_from": "2026-12-09",
+   "effective_from": "2026-12-12",
    "source_url": "https://cosmos.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T12:45:51Z",
-   "content_hash": "db4c83a2c8fc590d",
+   "fetched_at": "2026-12-12T15:36:11Z",
+   "content_hash": "da8ebc241fc843f2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "9f2af5cb327c6625"

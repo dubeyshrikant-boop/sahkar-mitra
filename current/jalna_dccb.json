@@ -18,15 +18,20 @@
  "content_hash": "c3a6d1e56e74ca96",
  "page_hash": "5ee71891f1cfd1e8",
  "effective_from": "2025-04-02",
- "last_checked": "2026-12-11T16:24:14Z",
+ "last_checked": "2026-12-12T15:36:11Z",
  "last_changed": "2026-12-05T05:18:36Z",
- "last_good_fetch": "2026-12-09T21:18:02Z",
+ "last_good_fetch": "2026-12-12T15:36:11Z",
  "source_date": "",
- "stale_since": "2026-12-10T14:09:58Z",
- "fail_count": 2,
- "last_error": "fetch failed: robots.txt unreachable: ConnectionError",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "बचत ठेवी",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 9,
  "rows": [
   {
@@ -48,7 +53,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "c3a6d1e56e74ca96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jalna_dccb",
@@ -69,7 +74,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "c3a6d1e56e74ca96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jalna_dccb",
@@ -90,7 +95,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "c3a6d1e56e74ca96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jalna_dccb",
@@ -111,7 +116,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "c3a6d1e56e74ca96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jalna_dccb",
@@ -132,7 +137,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "c3a6d1e56e74ca96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jalna_dccb",
@@ -153,7 +158,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "c3a6d1e56e74ca96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jalna_dccb",
@@ -174,7 +179,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "c3a6d1e56e74ca96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jalna_dccb",
@@ -195,7 +200,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "c3a6d1e56e74ca96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jalna_dccb",
@@ -216,7 +221,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "c3a6d1e56e74ca96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "3751d5cc8dcffd2f"

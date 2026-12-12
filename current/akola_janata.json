@@ -18,15 +18,27 @@
  "content_hash": "59e20fe150ab7f59",
  "page_hash": "1c407decff3503c6",
  "effective_from": "2026-09-11",
- "last_checked": "2026-12-11T16:24:14Z",
+ "last_checked": "2026-12-12T15:36:11Z",
  "last_changed": "2026-12-05T05:18:36Z",
- "last_good_fetch": "2026-12-09T21:18:02Z",
+ "last_good_fetch": "2026-12-12T15:36:11Z",
  "source_date": "",
- "stale_since": "2026-12-10T14:09:58Z",
- "fail_count": 2,
- "last_error": "fetch failed: robots.txt unreachable: ConnectionError",
- "warnings": [],
- "skipped": [],
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
+ "warnings": [
+  "general: no rate printed for 181–182 days",
+  "senior: no rate printed for 181–182 days"
+ ],
+ "skipped": [
+  {
+   "tenor_text": "Savings Deposit (w.e.f 01/02/2023)",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "Saral Tax Saving Fix Deposit Scheme * (Deposit for 5 Years)",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 14,
  "rows": [
   {
@@ -48,7 +60,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -69,7 +81,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -90,7 +102,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -111,7 +123,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -132,7 +144,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -153,7 +165,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -174,7 +186,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -195,7 +207,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -216,7 +228,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -237,7 +249,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -258,7 +270,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -279,7 +291,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -300,7 +312,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "akola_janata",
@@ -321,7 +333,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "59e20fe150ab7f59",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "420bf83f567aef89"
