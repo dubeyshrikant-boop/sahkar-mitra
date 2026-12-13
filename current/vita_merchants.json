@@ -18,28 +18,15 @@
  "content_hash": "3a3ae03f12724baa",
  "page_hash": "fc141efe27a0b370",
  "effective_from": "2026-05-01",
- "last_checked": "2026-12-12T15:36:11Z",
+ "last_checked": "2026-12-13T14:27:36Z",
  "last_changed": "2026-12-09T20:37:31Z",
  "last_good_fetch": "2026-12-12T15:36:11Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
- "warnings": [
-  "general: no rate printed for 1095–1095 days",
-  "institution: no rate printed for 1095–1095 days",
-  "senior: no rate printed for 1095–1095 days"
- ],
- "skipped": [
-  {
-   "tenor_text": "Dam – Didpat Deposit",
-   "reason": "excluded by config"
-  },
-  {
-   "tenor_text": "Dam-Duppat Deposit",
-   "reason": "excluded by config"
-  }
- ],
+ "stale_since": "2026-12-13T14:27:36Z",
+ "fail_count": 1,
+ "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "warnings": [],
+ "skipped": [],
  "row_count": 21,
  "rows": [
   {
@@ -61,7 +48,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -82,7 +69,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -103,7 +90,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -124,7 +111,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -145,7 +132,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -166,7 +153,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -187,7 +174,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -208,7 +195,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -229,7 +216,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -250,7 +237,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -271,7 +258,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -292,7 +279,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -313,7 +300,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -334,7 +321,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -355,7 +342,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -376,7 +363,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -397,7 +384,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -418,7 +405,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -439,7 +426,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -460,7 +447,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vita_merchants",
@@ -481,7 +468,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "3a3ae03f12724baa",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
  "layout": "9b48d46efaf6e6b8"
