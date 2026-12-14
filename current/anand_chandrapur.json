@@ -18,15 +18,24 @@
  "content_hash": "1f02101e1245bcec",
  "page_hash": "d61ae6a5b1fba353",
  "effective_from": "2024-01-01",
- "last_checked": "2026-12-13T14:27:36Z",
+ "last_checked": "2026-12-14T15:39:04Z",
  "last_changed": "2026-12-09T19:56:22Z",
- "last_good_fetch": "2026-12-12T15:36:11Z",
+ "last_good_fetch": "2026-12-14T15:39:04Z",
  "source_date": "",
- "stale_since": "2026-12-13T14:27:36Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Extra for Super Senior Citizen (Above 75 Years Citizen)",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "Saving Account",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 5,
  "rows": [
   {
@@ -48,7 +57,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "1f02101e1245bcec",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "anand_chandrapur",
@@ -69,7 +78,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "1f02101e1245bcec",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "anand_chandrapur",
@@ -90,7 +99,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "1f02101e1245bcec",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "anand_chandrapur",
@@ -111,7 +120,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "1f02101e1245bcec",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "anand_chandrapur",
@@ -132,7 +141,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "1f02101e1245bcec",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "e6a7ad705c56e1b6"
