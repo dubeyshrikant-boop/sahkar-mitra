@@ -18,13 +18,13 @@
  "content_hash": "8524e823a584c516",
  "page_hash": "54c53fde05259b23",
  "effective_from": "2026-11-01",
- "last_checked": "2026-12-14T15:39:04Z",
+ "last_checked": "2026-12-15T18:09:30Z",
  "last_changed": "2026-12-05T05:18:36Z",
  "last_good_fetch": "2026-12-14T15:39:04Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
+ "stale_since": "2026-12-15T18:09:30Z",
+ "fail_count": 1,
+ "last_error": "table layout changed (column headings / number of columns) since the last good read — held for a look (REV-15-L7-15)",
  "warnings": [],
  "skipped": [
   {
@@ -53,7 +53,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -74,7 +74,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -95,7 +95,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -116,7 +116,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -137,7 +137,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -158,7 +158,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -179,7 +179,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -200,7 +200,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -221,7 +221,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -242,7 +242,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -263,7 +263,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -284,7 +284,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -305,7 +305,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -326,7 +326,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -347,7 +347,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -368,7 +368,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -389,7 +389,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -410,7 +410,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -431,7 +431,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -452,7 +452,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -473,7 +473,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -494,7 +494,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -515,7 +515,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -536,7 +536,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -557,7 +557,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -578,7 +578,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -599,7 +599,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -620,7 +620,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -641,7 +641,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -662,7 +662,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -683,7 +683,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "svc",
@@ -704,8 +704,14 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "8524e823a584c516",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
- "layout": "be77b4084189bed8"
+ "layout": "be77b4084189bed8",
+ "held": {
+  "hash": "6e5f62367f9405f0",
+  "days": 1,
+  "first": "2026-12-15",
+  "last": "2026-12-15"
+ }
 }
