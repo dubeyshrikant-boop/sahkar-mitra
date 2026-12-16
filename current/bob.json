@@ -16,22 +16,17 @@
  "scheduled": null,
  "rbi_directions": "",
  "content_hash": "6b11f62efd797a81",
- "page_hash": "6ec8e878a41dd50d",
+ "page_hash": "0da13bf5e713a4f3",
  "effective_from": "2026-12-14",
- "last_checked": "2026-12-15T18:09:30Z",
+ "last_checked": "2026-12-16T12:22:33Z",
  "last_changed": "2026-12-14T15:39:04Z",
- "last_good_fetch": "2026-12-15T18:09:30Z",
+ "last_good_fetch": "2026-12-15T20:20:19Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
+ "stale_since": "2026-12-16T12:22:33Z",
+ "fail_count": 1,
+ "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
  "warnings": [],
- "skipped": [
-  {
-   "tenor_text": "Above 10 years (MACAD only)",
-   "reason": "excluded by config"
-  }
- ],
+ "skipped": [],
  "row_count": 42,
  "rows": [
   {
@@ -53,7 +48,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -74,7 +69,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -95,7 +90,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -116,7 +111,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -137,7 +132,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -158,7 +153,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -179,7 +174,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -200,7 +195,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -221,7 +216,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -242,7 +237,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -263,7 +258,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -284,7 +279,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -305,7 +300,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -326,7 +321,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -347,7 +342,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -368,7 +363,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -389,7 +384,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -410,7 +405,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -431,7 +426,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -452,7 +447,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -473,7 +468,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -494,7 +489,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -515,7 +510,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -536,7 +531,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -557,7 +552,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -578,7 +573,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -599,7 +594,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -620,7 +615,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -641,7 +636,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -662,7 +657,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -683,7 +678,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -704,7 +699,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -725,7 +720,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -746,7 +741,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -767,7 +762,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -788,7 +783,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -809,7 +804,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -830,7 +825,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -851,7 +846,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -872,7 +867,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -893,7 +888,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "bob",
@@ -914,7 +909,7 @@
    "fetched_at": "2026-12-14T15:39:04Z",
    "content_hash": "6b11f62efd797a81",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
  "layout": "7b88e7eae29d106b"
