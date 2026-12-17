@@ -18,15 +18,20 @@
  "content_hash": "6a57c6ed5dca3797",
  "page_hash": "1117b2ad061df400",
  "effective_from": "2026-05-02",
- "last_checked": "2026-12-16T12:22:33Z",
+ "last_checked": "2026-12-17T07:16:12Z",
  "last_changed": "2026-12-09T21:18:02Z",
- "last_good_fetch": "2026-12-15T20:20:19Z",
+ "last_good_fetch": "2026-12-17T07:16:12Z",
  "source_date": "",
- "stale_since": "2026-12-16T12:22:33Z",
- "fail_count": 1,
- "last_error": "table 1: not found on the page (match «^Sr\\. No\\. Duration Approved Interest Rate») — the page holds no table at all; the site's own words: «One moment, please... Loader Please wait while your request is being verified...»; no rate rows read from the page",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Double Money Scheme (120 Months)",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 10,
  "rows": [
   {
@@ -48,7 +53,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambika_mahila",
@@ -69,7 +74,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambika_mahila",
@@ -90,7 +95,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambika_mahila",
@@ -111,7 +116,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambika_mahila",
@@ -132,7 +137,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambika_mahila",
@@ -153,7 +158,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambika_mahila",
@@ -174,7 +179,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambika_mahila",
@@ -195,7 +200,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambika_mahila",
@@ -216,7 +221,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambika_mahila",
@@ -237,7 +242,7 @@
    "fetched_at": "2026-12-09T21:18:02Z",
    "content_hash": "6a57c6ed5dca3797",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "baa475a7d2787ce8"

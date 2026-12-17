@@ -16,17 +16,26 @@
  "scheduled": false,
  "rbi_directions": "",
  "content_hash": "e208e37a918a6beb",
- "page_hash": "ef68bfb13e66925d",
+ "page_hash": "66d0dcce147212c6",
  "effective_from": "",
- "last_checked": "2026-12-16T12:22:33Z",
+ "last_checked": "2026-12-17T07:16:12Z",
  "last_changed": "2026-12-05T05:18:36Z",
- "last_good_fetch": "2026-12-15T20:20:19Z",
+ "last_good_fetch": "2026-12-17T07:16:12Z",
  "source_date": "",
- "stale_since": "2026-12-16T12:22:33Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Saving Account (Daily Product Basis)",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "Special Saving Account",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 6,
  "rows": [
   {
@@ -48,7 +57,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "e208e37a918a6beb",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chitnavispura_ngp",
@@ -69,7 +78,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "e208e37a918a6beb",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chitnavispura_ngp",
@@ -90,7 +99,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "e208e37a918a6beb",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chitnavispura_ngp",
@@ -111,7 +120,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "e208e37a918a6beb",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chitnavispura_ngp",
@@ -132,7 +141,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "e208e37a918a6beb",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chitnavispura_ngp",
@@ -153,7 +162,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "e208e37a918a6beb",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "08bfeed92bf99540"

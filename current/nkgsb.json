@@ -18,14 +18,17 @@
  "content_hash": "bdefb84ee9b7689a",
  "page_hash": "60615d62096d1732",
  "effective_from": "2026-12-03",
- "last_checked": "2026-12-16T12:22:33Z",
+ "last_checked": "2026-12-17T07:16:12Z",
  "last_changed": "2026-12-05T05:18:36Z",
- "last_good_fetch": "2026-12-15T20:20:19Z",
+ "last_good_fetch": "2026-12-17T07:16:12Z",
  "source_date": "",
- "stale_since": "2026-12-16T12:22:33Z",
- "fail_count": 1,
- "last_error": "fetch failed: ReadTimeout",
- "warnings": [],
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
+ "warnings": [
+  "general: no rate printed for 731–759 days",
+  "senior: no rate printed for 731–759 days"
+ ],
  "skipped": [],
  "row_count": 24,
  "rows": [
@@ -48,7 +51,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -69,7 +72,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -90,7 +93,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -111,7 +114,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -132,7 +135,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -153,7 +156,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -174,7 +177,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -195,7 +198,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -216,7 +219,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -237,7 +240,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -258,7 +261,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -279,7 +282,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -300,7 +303,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -321,7 +324,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -342,7 +345,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -363,7 +366,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -384,7 +387,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -405,7 +408,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -426,7 +429,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -447,7 +450,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -468,7 +471,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -489,7 +492,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -510,7 +513,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -531,7 +534,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "bdefb84ee9b7689a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "8b321931edf67450"

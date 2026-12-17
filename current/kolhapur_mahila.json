@@ -18,14 +18,18 @@
  "content_hash": "127b02f307a4cd1a",
  "page_hash": "7d869482193dc92f",
  "effective_from": "2025-11-01",
- "last_checked": "2026-12-16T12:22:33Z",
+ "last_checked": "2026-12-17T07:16:12Z",
  "last_changed": "2026-12-09T20:37:31Z",
- "last_good_fetch": "2026-12-15T20:20:19Z",
+ "last_good_fetch": "2026-12-17T07:16:12Z",
  "source_date": "",
- "stale_since": "2026-12-16T12:22:33Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
- "warnings": [],
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
+ "warnings": [
+  "general: no rate printed for 366–394 days",
+  "general: no rate printed for 731–759 days",
+  "general: no rate printed for 1096–1125 days"
+ ],
  "skipped": [],
  "row_count": 7,
  "rows": [
@@ -48,7 +52,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "127b02f307a4cd1a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "kolhapur_mahila",
@@ -69,7 +73,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "127b02f307a4cd1a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "kolhapur_mahila",
@@ -90,7 +94,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "127b02f307a4cd1a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "kolhapur_mahila",
@@ -111,7 +115,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "127b02f307a4cd1a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "kolhapur_mahila",
@@ -132,7 +136,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "127b02f307a4cd1a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "kolhapur_mahila",
@@ -153,7 +157,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "127b02f307a4cd1a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "kolhapur_mahila",
@@ -174,7 +178,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "127b02f307a4cd1a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "f4238173ab1a173c"

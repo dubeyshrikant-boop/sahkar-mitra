@@ -18,15 +18,24 @@
  "content_hash": "9b35bad96f868806",
  "page_hash": "59f110463a707379",
  "effective_from": "2026-04-20",
- "last_checked": "2026-12-16T12:22:33Z",
+ "last_checked": "2026-12-17T07:16:12Z",
  "last_changed": "2026-12-09T19:56:22Z",
- "last_good_fetch": "2026-12-15T20:20:19Z",
+ "last_good_fetch": "2026-12-17T07:16:12Z",
  "source_date": "",
- "stale_since": "2026-12-16T12:22:33Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Savings Account",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "Vishvsanchay deposit Scheme (daily collection)",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 27,
  "rows": [
   {
@@ -48,7 +57,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -69,7 +78,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -90,7 +99,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -111,7 +120,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -132,7 +141,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -153,7 +162,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -174,7 +183,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -195,7 +204,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -216,7 +225,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -237,7 +246,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -258,7 +267,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -279,7 +288,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -300,7 +309,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -321,7 +330,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -342,7 +351,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -363,7 +372,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -384,7 +393,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -405,7 +414,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -426,7 +435,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -447,7 +456,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -468,7 +477,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -489,7 +498,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -510,7 +519,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -531,7 +540,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -552,7 +561,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -573,7 +582,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "vishwas_nashik",
@@ -594,7 +603,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "9b35bad96f868806",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "22032a8b7c62d860"

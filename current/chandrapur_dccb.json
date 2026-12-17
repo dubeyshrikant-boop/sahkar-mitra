@@ -16,15 +16,15 @@
  "scheduled": null,
  "rbi_directions": "",
  "content_hash": "2c2c3d6e551a1d90",
- "page_hash": "f2b983c9569ca744",
+ "page_hash": "220623828f59e49f",
  "effective_from": "",
- "last_checked": "2026-12-16T12:22:33Z",
+ "last_checked": "2026-12-17T07:16:12Z",
  "last_changed": "2026-12-09T20:25:19Z",
- "last_good_fetch": "2026-12-15T20:20:19Z",
+ "last_good_fetch": "2026-12-17T07:16:12Z",
  "source_date": "",
- "stale_since": "2026-12-16T12:22:33Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
  "skipped": [],
  "row_count": 7,
@@ -48,7 +48,7 @@
    "fetched_at": "2026-12-09T20:25:19Z",
    "content_hash": "2c2c3d6e551a1d90",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chandrapur_dccb",
@@ -69,7 +69,7 @@
    "fetched_at": "2026-12-09T20:25:19Z",
    "content_hash": "2c2c3d6e551a1d90",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chandrapur_dccb",
@@ -90,7 +90,7 @@
    "fetched_at": "2026-12-09T20:25:19Z",
    "content_hash": "2c2c3d6e551a1d90",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chandrapur_dccb",
@@ -111,7 +111,7 @@
    "fetched_at": "2026-12-09T20:25:19Z",
    "content_hash": "2c2c3d6e551a1d90",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chandrapur_dccb",
@@ -132,7 +132,7 @@
    "fetched_at": "2026-12-09T20:25:19Z",
    "content_hash": "2c2c3d6e551a1d90",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chandrapur_dccb",
@@ -153,7 +153,7 @@
    "fetched_at": "2026-12-09T20:25:19Z",
    "content_hash": "2c2c3d6e551a1d90",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "chandrapur_dccb",
@@ -174,7 +174,7 @@
    "fetched_at": "2026-12-09T20:25:19Z",
    "content_hash": "2c2c3d6e551a1d90",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "5ad2210af1b8670b"
