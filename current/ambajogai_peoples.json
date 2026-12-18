@@ -16,16 +16,18 @@
  "scheduled": null,
  "rbi_directions": "",
  "content_hash": "1dcc916ba44d5a08",
- "page_hash": "aa2f3c028b9e0cee",
+ "page_hash": "164fe4410349a3d6",
  "effective_from": "2026-10-01",
- "last_checked": "2026-12-17T07:16:12Z",
+ "last_checked": "2026-12-18T06:34:21Z",
  "last_changed": "2026-12-12T15:36:11Z",
- "last_good_fetch": "2026-12-15T20:20:19Z",
+ "last_good_fetch": "2026-12-18T06:34:21Z",
  "source_date": "",
- "stale_since": "2026-12-16T12:22:33Z",
- "fail_count": 2,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
- "warnings": [],
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
+ "warnings": [
+  "general: no rate printed for 366–394 days"
+ ],
  "skipped": [],
  "row_count": 3,
  "rows": [
@@ -48,7 +50,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "1dcc916ba44d5a08",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambajogai_peoples",
@@ -69,7 +71,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "1dcc916ba44d5a08",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "ambajogai_peoples",
@@ -90,7 +92,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "1dcc916ba44d5a08",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "bd3404f1348a353f"
