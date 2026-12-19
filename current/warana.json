@@ -18,24 +18,15 @@
  "content_hash": "f43b7afe89c7c596",
  "page_hash": "cea7beeb68b76feb",
  "effective_from": "2026-10-21",
- "last_checked": "2026-12-17T07:16:12Z",
+ "last_checked": "2026-12-19T06:11:08Z",
  "last_changed": "2026-12-09T20:37:31Z",
  "last_good_fetch": "2026-12-17T07:16:12Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
- "warnings": [
-  "general: no rate printed for 1096–1124 days",
-  "institution: no rate printed for 1096–1124 days",
-  "senior: no rate printed for 1096–1124 days"
- ],
- "skipped": [
-  {
-   "tenor_text": "Special Scheme 13 Months ₹1.00 Crore Above",
-   "reason": "excluded by config"
-  }
- ],
+ "stale_since": "2026-12-19T06:11:08Z",
+ "fail_count": 1,
+ "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "warnings": [],
+ "skipped": [],
  "row_count": 21,
  "rows": [
   {
@@ -57,7 +48,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -78,7 +69,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -99,7 +90,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -120,7 +111,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -141,7 +132,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -162,7 +153,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -183,7 +174,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -204,7 +195,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -225,7 +216,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -246,7 +237,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -267,7 +258,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -288,7 +279,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -309,7 +300,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -330,7 +321,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -351,7 +342,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -372,7 +363,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -393,7 +384,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -414,7 +405,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -435,7 +426,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -456,7 +447,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "warana",
@@ -477,7 +468,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "f43b7afe89c7c596",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
  "layout": "fdae14d99f4ee533"

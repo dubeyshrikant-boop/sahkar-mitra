@@ -1,7 +1,7 @@
 {
  "bank_id": "bharat_coop",
  "effective_from": "2026-12-18",
- "first_seen": "2026-12-18T06:34:21Z",
+ "first_seen": "2026-12-19T06:11:08Z",
  "content_hash": "584b9ae30133bbd1",
  "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
  "rows": [
@@ -21,7 +21,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -42,7 +42,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -63,7 +63,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -84,7 +84,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -105,7 +105,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -126,7 +126,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -147,7 +147,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -168,7 +168,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -189,7 +189,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -210,7 +210,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -231,7 +231,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -252,7 +252,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -273,7 +273,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -294,7 +294,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -315,7 +315,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -336,7 +336,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -357,7 +357,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -378,7 +378,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -399,7 +399,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"
@@ -420,7 +420,7 @@
    "effective_from": "2026-12-18",
    "source_url": "https://www.bharatbank.bank.in/interest_rates_fd.html",
    "source_kind": "html",
-   "fetched_at": "2026-12-18T06:34:21Z",
+   "fetched_at": "2026-12-19T06:11:08Z",
    "content_hash": "584b9ae30133bbd1",
    "read_by": "parser",
    "status": "published"

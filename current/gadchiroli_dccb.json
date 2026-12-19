@@ -16,15 +16,15 @@
  "scheduled": null,
  "rbi_directions": "",
  "content_hash": "842eec16e5e4ee0b",
- "page_hash": "61fbdcebc31214b3",
+ "page_hash": "b79bb1a46362b622",
  "effective_from": "",
- "last_checked": "2026-12-18T06:34:21Z",
+ "last_checked": "2026-12-19T06:11:08Z",
  "last_changed": "2026-12-05T05:18:36Z",
- "last_good_fetch": "2026-12-17T07:16:12Z",
+ "last_good_fetch": "2026-12-19T06:11:08Z",
  "source_date": "",
- "stale_since": "2026-12-18T06:34:21Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectionError",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
  "skipped": [],
  "row_count": 8,
@@ -48,7 +48,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "842eec16e5e4ee0b",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "gadchiroli_dccb",
@@ -69,7 +69,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "842eec16e5e4ee0b",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "gadchiroli_dccb",
@@ -90,7 +90,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "842eec16e5e4ee0b",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "gadchiroli_dccb",
@@ -111,7 +111,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "842eec16e5e4ee0b",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "gadchiroli_dccb",
@@ -132,7 +132,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "842eec16e5e4ee0b",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "gadchiroli_dccb",
@@ -153,7 +153,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "842eec16e5e4ee0b",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "gadchiroli_dccb",
@@ -174,7 +174,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "842eec16e5e4ee0b",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "gadchiroli_dccb",
@@ -195,7 +195,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "842eec16e5e4ee0b",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "e3ccbe6ca64fbf45"
