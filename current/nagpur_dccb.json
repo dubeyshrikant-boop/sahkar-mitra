@@ -18,15 +18,20 @@
  "content_hash": "73d697c4d4a1687e",
  "page_hash": "799739da92a3126a",
  "effective_from": "",
- "last_checked": "2026-12-19T06:11:08Z",
+ "last_checked": "2026-12-20T06:16:59Z",
  "last_changed": "2026-12-04T21:35:52Z",
- "last_good_fetch": "2026-12-17T07:16:12Z",
+ "last_good_fetch": "2026-12-20T06:16:59Z",
  "source_date": "",
- "stale_since": "2026-12-19T06:11:08Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Saving Accounts",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 8,
  "rows": [
   {
@@ -48,7 +53,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "73d697c4d4a1687e",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nagpur_dccb",
@@ -69,7 +74,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "73d697c4d4a1687e",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nagpur_dccb",
@@ -90,7 +95,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "73d697c4d4a1687e",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nagpur_dccb",
@@ -111,7 +116,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "73d697c4d4a1687e",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nagpur_dccb",
@@ -132,7 +137,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "73d697c4d4a1687e",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nagpur_dccb",
@@ -153,7 +158,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "73d697c4d4a1687e",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nagpur_dccb",
@@ -174,7 +179,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "73d697c4d4a1687e",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nagpur_dccb",
@@ -195,7 +200,7 @@
    "fetched_at": "2026-12-04T21:35:52Z",
    "content_hash": "73d697c4d4a1687e",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "206a78270b7cb9c8"
