@@ -18,23 +18,15 @@
  "content_hash": "a55a2d386228347f",
  "page_hash": "be07bd124cf68d9a",
  "effective_from": "2026-12-07",
- "last_checked": "2026-12-19T06:11:08Z",
+ "last_checked": "2026-12-21T07:15:53Z",
  "last_changed": "2026-12-12T15:36:11Z",
  "last_good_fetch": "2026-12-19T06:11:08Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
- "warnings": [
-  "general: no rate printed for 1096–1825 days",
-  "senior: no rate printed for 1096–1825 days"
- ],
- "skipped": [
-  {
-   "tenor_text": "03 Year to 05 Years (RIS)",
-   "reason": "excluded by config"
-  }
- ],
+ "stale_since": "2026-12-21T07:15:53Z",
+ "fail_count": 1,
+ "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "warnings": [],
+ "skipped": [],
  "row_count": 12,
  "rows": [
   {
@@ -56,7 +48,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -77,7 +69,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -98,7 +90,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -119,7 +111,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -140,7 +132,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -161,7 +153,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -182,7 +174,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -203,7 +195,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -224,7 +216,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -245,7 +237,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -266,7 +258,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "vaidyanath_parli",
@@ -287,7 +279,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "a55a2d386228347f",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
  "layout": "d155d3923c6f7884"
