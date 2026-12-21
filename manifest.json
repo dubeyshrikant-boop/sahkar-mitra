@@ -1,0 +1,45 @@
+{
+ "version": "1",
+ "base": "https://github.com/dubeyshrikant-boop/sahkar-mitra/raw/pratibha-voice",
+ "size": 581792333,
+ "sha256": "b4970aca066cc7103da66337a1e7166473835b64a3c1823cde5a9bd8d55f7429",
+ "model": "ggml-large-v3-turbo-q5_0.bin",
+ "parts": [
+  {
+   "name": "voice.zip.001",
+   "size": 90000000,
+   "sha256": "4b4bb98c222c2bb844e0f29647537e255664b430ef04ed2250e40603a395766e"
+  },
+  {
+   "name": "voice.zip.002",
+   "size": 90000000,
+   "sha256": "c1be9c6e98d88f426aeab607e1360ebdbf119a4078febeef205cc02287cb2026"
+  },
+  {
+   "name": "voice.zip.003",
+   "size": 90000000,
+   "sha256": "360435111148e6c036b962f0fac7c09132bf599ba2e0efc14fd06db866a2ba65"
+  },
+  {
+   "name": "voice.zip.004",
+   "size": 90000000,
+   "sha256": "29a90f5291a7335b55679cdc1cdb7160cfa7b9023a742cdfc9b7e338634434b9"
+  },
+  {
+   "name": "voice.zip.005",
+   "size": 90000000,
+   "sha256": "f4ce826ce94ec2c7aaf41146e0636e0d5d66a741ac0714d081438dee89808f53"
+  },
+  {
+   "name": "voice.zip.006",
+   "size": 90000000,
+   "sha256": "980f9778ca4b2b77f4cee6d3c23897be41cc3b52b54159814e7fd7ebc9c8b11f"
+  },
+  {
+   "name": "voice.zip.007",
+   "size": 41792333,
+   "sha256": "3e74d549335544a423a771c94be35e8f1896d0bab9e7ac8fb9f6a002bd25dce7"
+  }
+ ],
+ "note": "Boffin Meta आवाज पॅक — whisper.cpp (MIT) + Whisper model (MIT). pratibha/voice.py installs only these sha256."
+}
