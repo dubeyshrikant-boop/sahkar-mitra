@@ -15,16 +15,16 @@
  "multi_state": false,
  "scheduled": null,
  "rbi_directions": "",
- "content_hash": "e1781c18369f969a",
- "page_hash": "a2f5018a5b2719e5",
- "effective_from": "2026-11-10",
- "last_checked": "2026-12-21T07:15:53Z",
- "last_changed": "2026-12-04T21:35:52Z",
- "last_good_fetch": "2026-12-19T06:11:08Z",
+ "content_hash": "98e18b00a8ae3903",
+ "page_hash": "75c7ab3490f1e2ed",
+ "effective_from": "2026-12-21",
+ "last_checked": "2026-12-22T07:32:10Z",
+ "last_changed": "2026-12-22T07:32:10Z",
+ "last_good_fetch": "2026-12-22T07:32:10Z",
  "source_date": "",
- "stale_since": "2026-12-21T07:15:53Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ReadTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
  "skipped": [],
  "row_count": 30,
@@ -45,10 +45,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -66,10 +66,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -87,10 +87,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -108,10 +108,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -129,10 +129,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -150,10 +150,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -171,10 +171,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -192,10 +192,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -213,10 +213,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -234,10 +234,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -255,10 +255,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -276,10 +276,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -297,10 +297,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -318,10 +318,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -339,10 +339,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -360,10 +360,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -381,10 +381,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -402,10 +402,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -423,10 +423,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -444,10 +444,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -465,10 +465,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -486,10 +486,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -507,10 +507,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -528,10 +528,10 @@
    "effective_from": "2026-11-10",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -545,14 +545,14 @@
    "tenor_min_days": 333,
    "tenor_max_days": 333,
    "tenor_text": "333 days",
-   "rate": 6.5,
-   "effective_from": "2026-11-10",
+   "rate": 6.65,
+   "effective_from": "2026-12-21",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -566,14 +566,14 @@
    "tenor_min_days": 444,
    "tenor_max_days": 444,
    "tenor_text": "444 days",
-   "rate": 6.9,
-   "effective_from": "2026-11-10",
+   "rate": 7.05,
+   "effective_from": "2026-12-21",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -588,13 +588,13 @@
    "tenor_max_days": 555,
    "tenor_text": "555 days",
    "rate": 6.3,
-   "effective_from": "2026-11-10",
+   "effective_from": "2026-12-21",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -608,14 +608,14 @@
    "tenor_min_days": 333,
    "tenor_max_days": 333,
    "tenor_text": "333 days",
-   "rate": 7.0,
-   "effective_from": "2026-11-10",
+   "rate": 7.15,
+   "effective_from": "2026-12-21",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -629,14 +629,14 @@
    "tenor_min_days": 444,
    "tenor_max_days": 444,
    "tenor_text": "444 days",
-   "rate": 7.4,
-   "effective_from": "2026-11-10",
+   "rate": 7.55,
+   "effective_from": "2026-12-21",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "cent",
@@ -651,13 +651,13 @@
    "tenor_max_days": 555,
    "tenor_text": "555 days",
    "rate": 6.8,
-   "effective_from": "2026-11-10",
+   "effective_from": "2026-12-21",
    "source_url": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-04T21:35:52Z",
-   "content_hash": "e1781c18369f969a",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "98e18b00a8ae3903",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "0ad6db56cc660f26"

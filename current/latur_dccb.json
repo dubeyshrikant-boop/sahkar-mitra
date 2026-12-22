@@ -18,24 +18,15 @@
  "content_hash": "3e5839e955d8a441",
  "page_hash": "1e6cd1df553569a1",
  "effective_from": "2023-02-01",
- "last_checked": "2026-12-21T07:15:53Z",
+ "last_checked": "2026-12-22T07:32:10Z",
  "last_changed": "2026-12-05T06:05:59Z",
  "last_good_fetch": "2026-12-21T07:15:53Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
+ "stale_since": "2026-12-22T07:32:10Z",
+ "fail_count": 1,
+ "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
  "warnings": [],
- "skipped": [
-  {
-   "tenor_text": "Individual Savings Account",
-   "reason": "excluded by config"
-  },
-  {
-   "tenor_text": "Bank Staff Savings Account",
-   "reason": "excluded by config"
-  }
- ],
+ "skipped": [],
  "row_count": 12,
  "rows": [
   {
@@ -57,7 +48,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -78,7 +69,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -99,7 +90,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -120,7 +111,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -141,7 +132,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -162,7 +153,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -183,7 +174,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -204,7 +195,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -225,7 +216,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -246,7 +237,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -267,7 +258,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "latur_dccb",
@@ -288,7 +279,7 @@
    "fetched_at": "2026-12-05T06:05:59Z",
    "content_hash": "3e5839e955d8a441",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
  "layout": "5ee8077bc60adc95"

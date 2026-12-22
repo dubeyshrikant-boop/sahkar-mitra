@@ -18,15 +18,20 @@
  "content_hash": "8d6b0ba9efd6c9df",
  "page_hash": "df38cfb34df2ed0b",
  "effective_from": "",
- "last_checked": "2026-12-21T07:15:53Z",
+ "last_checked": "2026-12-22T07:32:10Z",
  "last_changed": "2026-12-09T20:37:31Z",
- "last_good_fetch": "2026-12-19T06:11:08Z",
+ "last_good_fetch": "2026-12-22T07:32:10Z",
  "source_date": "",
- "stale_since": "2026-12-21T07:15:53Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Savings Account",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 16,
  "rows": [
   {
@@ -48,7 +53,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -69,7 +74,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -90,7 +95,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -111,7 +116,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -132,7 +137,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -153,7 +158,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -174,7 +179,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -195,7 +200,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -216,7 +221,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -237,7 +242,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -258,7 +263,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -279,7 +284,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -300,7 +305,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -321,7 +326,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -342,7 +347,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "sharad_solapur",
@@ -363,7 +368,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "8d6b0ba9efd6c9df",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "08d984d6798f75a6"

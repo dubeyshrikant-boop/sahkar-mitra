@@ -15,18 +15,31 @@
  "multi_state": false,
  "scheduled": null,
  "rbi_directions": "",
- "content_hash": "48e7f9171977e4c4",
- "page_hash": "9ee91292046f4620",
+ "content_hash": "c7f51583e735a19d",
+ "page_hash": "655bdedd91f143b6",
  "effective_from": "2025-11-24",
- "last_checked": "2026-12-21T07:15:53Z",
- "last_changed": "2026-12-09T21:18:02Z",
- "last_good_fetch": "2026-12-19T06:11:08Z",
+ "last_checked": "2026-12-22T07:32:10Z",
+ "last_changed": "2026-12-22T07:32:10Z",
+ "last_good_fetch": "2026-12-22T07:32:10Z",
  "source_date": "",
- "stale_since": "2026-12-21T07:15:53Z",
- "fail_count": 1,
- "last_error": "table 1: not found on the page (match «^Interest Rates on Term Deposits Deposit Type / Tenor») — the page holds no table at all; the site's own words: «One moment, please... Loader Please wait while your request is being verified...»; no rate rows read from the page",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "BHAGYASHRI THEV (30 MONTHS) ( MONTHLY / QUARTERLY INTEREST)",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "KANYARATNA DHANVARDHINI THEV",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "SAVING DEPOSIT (From 17/05/2021)",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 21,
  "rows": [
   {
@@ -45,10 +58,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -66,10 +79,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -87,10 +100,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -108,10 +121,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -129,10 +142,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -150,10 +163,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -171,10 +184,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -192,10 +205,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -213,10 +226,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -234,10 +247,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -255,10 +268,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -276,10 +289,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -297,10 +310,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -318,10 +331,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -339,10 +352,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -356,14 +369,14 @@
    "tenor_min_days": 500,
    "tenor_max_days": 500,
    "tenor_text": "PANCHGANGA FIX DEPOSIT (500 DAYS)",
-   "rate": 7.5,
+   "rate": 7.75,
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -381,10 +394,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -402,10 +415,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -423,10 +436,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -440,14 +453,14 @@
    "tenor_min_days": 500,
    "tenor_max_days": 500,
    "tenor_text": "PANCHGANGA FIX DEPOSIT (500 DAYS)",
-   "rate": 7.75,
+   "rate": 8.0,
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -465,10 +478,10 @@
    "effective_from": "2025-11-24",
    "source_url": "https://panchganga.bank.in/products/term-deposit",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T21:18:02Z",
-   "content_hash": "48e7f9171977e4c4",
+   "fetched_at": "2026-12-22T07:32:10Z",
+   "content_hash": "c7f51583e735a19d",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "515086bd82c0e129"

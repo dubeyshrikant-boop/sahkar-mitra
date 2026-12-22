@@ -18,13 +18,13 @@
  "content_hash": "ceafa7726f137049",
  "page_hash": "c4043ffcfc267a96",
  "effective_from": "2026-05-01",
- "last_checked": "2026-12-21T07:15:53Z",
+ "last_checked": "2026-12-22T07:32:10Z",
  "last_changed": "2026-12-09T20:37:31Z",
- "last_good_fetch": "2026-12-19T06:11:08Z",
+ "last_good_fetch": "2026-12-22T07:32:10Z",
  "source_date": "",
- "stale_since": "2026-12-21T07:15:53Z",
- "fail_count": 1,
- "last_error": "table 1: not found on the page (match «^Sr\\. Details General Senior Citizen Society») — the page holds no table at all; the site's own words: «One moment, please... Loader Please wait while your request is being verified...»; no rate rows read from the page",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
  "skipped": [],
  "row_count": 30,
@@ -48,7 +48,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -69,7 +69,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -90,7 +90,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -111,7 +111,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -132,7 +132,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -153,7 +153,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -174,7 +174,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -195,7 +195,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -216,7 +216,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -237,7 +237,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -258,7 +258,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -279,7 +279,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -300,7 +300,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -321,7 +321,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -342,7 +342,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -363,7 +363,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -384,7 +384,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -405,7 +405,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -426,7 +426,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -447,7 +447,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -468,7 +468,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -489,7 +489,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -510,7 +510,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -531,7 +531,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -552,7 +552,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -573,7 +573,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -594,7 +594,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -615,7 +615,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -636,7 +636,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nandani",
@@ -657,7 +657,7 @@
    "fetched_at": "2026-12-09T20:37:31Z",
    "content_hash": "ceafa7726f137049",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "9b53950bae5ff8e6"
