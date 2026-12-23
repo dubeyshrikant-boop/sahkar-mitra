@@ -18,12 +18,12 @@
  "content_hash": "8524e823a584c516",
  "page_hash": "54c53fde05259b23",
  "effective_from": "2026-11-01",
- "last_checked": "2026-12-22T07:32:10Z",
+ "last_checked": "2026-12-23T07:13:54Z",
  "last_changed": "2026-12-05T05:18:36Z",
  "last_good_fetch": "2026-12-14T15:39:04Z",
  "source_date": "",
  "stale_since": "2026-12-15T18:09:30Z",
- "fail_count": 8,
+ "fail_count": 9,
  "last_error": "120 Days (general): big change 5.25 → 7.75; 120 Days (senior): big change 5.75 → 8.25; table layout changed (column headings / number of columns) since the last good read — held for a look (REV-15-L7-15)",
  "warnings": [],
  "skipped": [
@@ -710,8 +710,8 @@
  "layout": "be77b4084189bed8",
  "held": {
   "hash": "2e6fbce74f1fa57c",
-  "days": 4,
+  "days": 5,
   "first": "2026-12-18",
-  "last": "2026-12-22"
+  "last": "2026-12-23"
  }
 }
