@@ -16,17 +16,22 @@
  "scheduled": true,
  "rbi_directions": "",
  "content_hash": "6d0a366a773155a2",
- "page_hash": "b21b62ddf7943cdf",
+ "page_hash": "f952149008168f2e",
  "effective_from": "2026-01-01",
- "last_checked": "2026-12-23T07:13:54Z",
+ "last_checked": "2026-12-24T07:26:22Z",
  "last_changed": "2026-12-09T19:56:22Z",
- "last_good_fetch": "2026-12-21T07:15:53Z",
+ "last_good_fetch": "2026-12-24T07:26:22Z",
  "source_date": "",
- "stale_since": "2026-12-22T07:32:10Z",
- "fail_count": 2,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Tax Benefit Scheme (60 Months)",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 14,
  "rows": [
   {
@@ -48,7 +53,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -69,7 +74,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -90,7 +95,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -111,7 +116,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -132,7 +137,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -153,7 +158,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -174,7 +179,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -195,7 +200,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -216,7 +221,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -237,7 +242,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -258,7 +263,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -279,7 +284,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -300,7 +305,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "thane_bharat",
@@ -321,7 +326,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "6d0a366a773155a2",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "4734e84e3c086949"

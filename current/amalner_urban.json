@@ -18,23 +18,14 @@
  "content_hash": "b2d9905caf1ca2b0",
  "page_hash": "0125301ac43f12e1",
  "effective_from": "",
- "last_checked": "2026-12-23T07:13:54Z",
+ "last_checked": "2026-12-24T07:26:22Z",
  "last_changed": "2026-12-12T15:36:11Z",
  "last_good_fetch": "2026-12-23T07:13:54Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
- "warnings": [
-  "general: no rate printed for 366–394 days",
-  "general: no rate printed for 731–759 days",
-  "general: no rate printed for 1096–1124 days",
-  "general: no rate printed for 1826–1854 days",
-  "senior: no rate printed for 366–394 days",
-  "senior: no rate printed for 731–759 days",
-  "senior: no rate printed for 1096–1124 days",
-  "senior: no rate printed for 1826–1854 days"
- ],
+ "stale_since": "2026-12-24T07:26:22Z",
+ "fail_count": 1,
+ "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "warnings": [],
  "skipped": [],
  "row_count": 16,
  "rows": [
@@ -57,7 +48,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -78,7 +69,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -99,7 +90,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -120,7 +111,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -141,7 +132,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -162,7 +153,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -183,7 +174,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -204,7 +195,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -225,7 +216,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -246,7 +237,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -267,7 +258,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -288,7 +279,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -309,7 +300,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -330,7 +321,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -351,7 +342,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "amalner_urban",
@@ -372,7 +363,7 @@
    "fetched_at": "2026-12-12T15:36:11Z",
    "content_hash": "b2d9905caf1ca2b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
  "layout": "faf0ba4cbd8d462d"
