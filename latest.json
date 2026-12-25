@@ -41,5 +41,61 @@
   "date": "2026-12-09",
   "notes": "सहकार श्री 1.3 — 🔑 नवीन प्रवेश (नाव + पासवर्ड) व वरचा पट्टा; 🚶 अल्पबचत / वसुली प्रतिनिधी संरक्षक अभिप्राय; अहवाल अधिक अचूक (पुनर्गणना ० फरक, विभागाच्या नजरेने तपासणी, सेवा / पगारदार २०२६-२७); 🗓 फर्म वेळापत्रक, 🧮 शासन दराने शुल्क + बिल, 📁 कार्यपत्रे संच, गृहनिर्माण कार्यपत्रे; दुरुस्त्या.",
   "url": "https://github.com/dubeyshrikant-boop/sahkar-mitra/raw/shri-download/SahkarShri_Download.exe"
+ },
+ "pay": {
+  "v": 1,
+  "kid": "v2",
+  "data": {
+   "upi_id": "",
+   "payee": "Boffin Meta LLP",
+   "bank": {
+    "holder": "Boffin Meta LLP",
+    "acct": "2301269369369369",
+    "ifsc": "AUBL0002369",
+    "bank": "AU Small Finance Bank",
+    "branch": "CA Road, Nagpur"
+   },
+   "price_annual": "30000",
+   "gst_registered": false,
+   "gst_pct": 18,
+   "gstin": "",
+   "griha_price_annual": "25000",
+   "packages": [
+    {
+     "id": "pkg_auditor",
+     "price": 30000
+    },
+    {
+     "id": "pkg_start",
+     "price": 18000
+    },
+    {
+     "id": "pkg_pacs",
+     "price": 18000
+    },
+    {
+     "id": "pkg_consult",
+     "price": 25000
+    },
+    {
+     "id": "pkg_combo",
+     "price": 50000
+    },
+    {
+     "id": "pkg_mis",
+     "price": 15000
+    },
+    {
+     "id": "pkg_ia",
+     "price": 20000
+    },
+    {
+     "id": "pkg_circulars",
+     "price": 10000
+    }
+   ],
+   "serial": 202612250449
+  },
+  "sig": "ypZK5PvDQIDjg40AGy6GP5HNAEZ0xPPpDVjbuDNxJDN/sPwmVcwHn2dPizTKCUyXQKke2kZyKyBmMkVmHeTMBw=="
  }
 }
