@@ -16,16 +16,20 @@
  "scheduled": null,
  "rbi_directions": "",
  "content_hash": "091b9a39f9196c2f",
- "page_hash": "0095666bc338a1c3",
+ "page_hash": "c920b127f2a605f6",
  "effective_from": "",
- "last_checked": "2026-12-24T07:26:22Z",
+ "last_checked": "2026-12-25T07:41:25Z",
  "last_changed": "2026-12-09T19:56:22Z",
- "last_good_fetch": "2026-12-23T07:13:54Z",
+ "last_good_fetch": "2026-12-25T07:41:25Z",
  "source_date": "",
- "stale_since": "2026-12-24T07:26:22Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
- "warnings": [],
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
+ "warnings": [
+  "general: no rate printed for 1825–1825 days",
+  "institution: no rate printed for 1825–1825 days",
+  "senior: no rate printed for 1825–1825 days"
+ ],
  "skipped": [],
  "row_count": 21,
  "rows": [
@@ -48,7 +52,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -69,7 +73,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -90,7 +94,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -111,7 +115,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -132,7 +136,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -153,7 +157,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -174,7 +178,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -195,7 +199,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -216,7 +220,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -237,7 +241,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -258,7 +262,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -279,7 +283,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -300,7 +304,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -321,7 +325,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -342,7 +346,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -363,7 +367,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -384,7 +388,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -405,7 +409,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -426,7 +430,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -447,7 +451,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "jijamata_pune",
@@ -468,7 +472,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "091b9a39f9196c2f",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "f644e9d9592be79a"

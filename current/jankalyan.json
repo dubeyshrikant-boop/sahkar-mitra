@@ -18,12 +18,12 @@
  "content_hash": "cff52de579604175",
  "page_hash": "a56cdbbb16af7bda",
  "effective_from": "2026-12-05",
- "last_checked": "2026-12-24T07:26:22Z",
+ "last_checked": "2026-12-25T07:41:25Z",
  "last_changed": "2026-12-09T19:56:22Z",
  "last_good_fetch": "2026-12-21T07:15:53Z",
  "source_date": "",
  "stale_since": "2026-12-22T07:32:10Z",
- "fail_count": 3,
+ "fail_count": 4,
  "last_error": "table layout changed (column headings / number of columns) since the last good read — held for a look (REV-15-L7-15)",
  "warnings": [],
  "skipped": [
@@ -605,8 +605,8 @@
  "layout": "22ee4a1554e9bd9a",
  "held": {
   "hash": "cff52de579604175",
-  "days": 3,
+  "days": 4,
   "first": "2026-12-22",
-  "last": "2026-12-24"
+  "last": "2026-12-25"
  }
 }
