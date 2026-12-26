@@ -18,12 +18,12 @@
  "content_hash": "d0792a788a3d5a7d",
  "page_hash": "b1aa580659d3355c",
  "effective_from": "2026-10-23",
- "last_checked": "2026-12-25T07:41:25Z",
+ "last_checked": "2026-12-26T07:17:06Z",
  "last_changed": "2026-12-04T21:35:52Z",
  "last_good_fetch": "2026-12-14T15:39:04Z",
  "source_date": "",
  "stale_since": "2026-12-15T18:09:30Z",
- "fail_count": 10,
+ "fail_count": 11,
  "last_error": "same slab printed twice with different rates: 2–444 days [7.0, 7.05]",
  "warnings": [],
  "skipped": [],
@@ -411,8 +411,8 @@
  "layout": "edccedb9ec167541",
  "held": {
   "hash": "da2da9b5004bee6f",
-  "days": 9,
+  "days": 10,
   "first": "2026-12-15",
-  "last": "2026-12-25"
+  "last": "2026-12-26"
  }
 }
