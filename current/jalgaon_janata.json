@@ -15,17 +15,18 @@
  "multi_state": false,
  "scheduled": true,
  "rbi_directions": "",
- "content_hash": "4f46d204f49e33b8",
- "page_hash": "d07c716f85872e34",
+ "content_hash": "e1e1bb29e33cfcbd",
+ "page_hash": "48f39649f005656a",
  "effective_from": "",
- "last_checked": "2026-12-27T07:12:01Z",
- "last_changed": "2026-12-05T06:05:59Z",
- "last_good_fetch": "2026-12-27T07:12:01Z",
+ "last_checked": "2026-12-28T08:06:26Z",
+ "last_changed": "2026-12-28T08:06:26Z",
+ "last_good_fetch": "2026-12-28T08:06:26Z",
  "source_date": "",
  "stale_since": "",
  "fail_count": 0,
  "last_error": "",
  "warnings": [
+  "general: no rate printed for 181–394 days",
   "general: no rate printed for 427–455 days",
   "general: no rate printed for 457–486 days",
   "general: no rate printed for 549–577 days",
@@ -33,11 +34,15 @@
  ],
  "skipped": [
   {
+   "tenor_text": "१८ १ ते ३९४ दिवस",
+   "reason": "tenor not readable"
+  },
+  {
    "tenor_text": "६० महिने (MIS)",
    "reason": "excluded by config"
   }
  ],
- "row_count": 10,
+ "row_count": 9,
  "rows": [
   {
    "bank_id": "jalgaon_janata",
@@ -55,8 +60,8 @@
    "effective_from": "",
    "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
+   "fetched_at": "2026-12-28T08:06:26Z",
+   "content_hash": "e1e1bb29e33cfcbd",
    "read_by": "parser",
    "status": "published"
   },
@@ -76,29 +81,8 @@
    "effective_from": "",
    "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
-   "read_by": "parser",
-   "status": "published"
-  },
-  {
-   "bank_id": "jalgaon_janata",
-   "bank_name_mr": "जळगाव जनता सहकारी बँक",
-   "bank_type": "ucb",
-   "district": "जळगाव",
-   "scheme": "regular",
-   "category": "general",
-   "amount_min": null,
-   "amount_max": 9999999,
-   "tenor_min_days": 181,
-   "tenor_max_days": 394,
-   "tenor_text": "१८१ ते ३९४ दिवस",
-   "rate": 5.75,
-   "effective_from": "",
-   "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
-   "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
+   "fetched_at": "2026-12-28T08:06:26Z",
+   "content_hash": "e1e1bb29e33cfcbd",
    "read_by": "parser",
    "status": "published"
   },
@@ -118,8 +102,8 @@
    "effective_from": "",
    "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
+   "fetched_at": "2026-12-28T08:06:26Z",
+   "content_hash": "e1e1bb29e33cfcbd",
    "read_by": "parser",
    "status": "published"
   },
@@ -139,8 +123,8 @@
    "effective_from": "",
    "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
+   "fetched_at": "2026-12-28T08:06:26Z",
+   "content_hash": "e1e1bb29e33cfcbd",
    "read_by": "parser",
    "status": "published"
   },
@@ -160,8 +144,8 @@
    "effective_from": "",
    "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
+   "fetched_at": "2026-12-28T08:06:26Z",
+   "content_hash": "e1e1bb29e33cfcbd",
    "read_by": "parser",
    "status": "published"
   },
@@ -181,8 +165,8 @@
    "effective_from": "",
    "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
+   "fetched_at": "2026-12-28T08:06:26Z",
+   "content_hash": "e1e1bb29e33cfcbd",
    "read_by": "parser",
    "status": "published"
   },
@@ -202,8 +186,8 @@
    "effective_from": "",
    "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
+   "fetched_at": "2026-12-28T08:06:26Z",
+   "content_hash": "e1e1bb29e33cfcbd",
    "read_by": "parser",
    "status": "published"
   },
@@ -223,8 +207,8 @@
    "effective_from": "",
    "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
+   "fetched_at": "2026-12-28T08:06:26Z",
+   "content_hash": "e1e1bb29e33cfcbd",
    "read_by": "parser",
    "status": "published"
   },
@@ -244,8 +228,8 @@
    "effective_from": "",
    "source_url": "https://www.jjsbl.bank.in/fixed-deposit-service",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T06:05:59Z",
-   "content_hash": "4f46d204f49e33b8",
+   "fetched_at": "2026-12-28T08:06:26Z",
+   "content_hash": "e1e1bb29e33cfcbd",
    "read_by": "parser",
    "status": "published"
   }

@@ -18,13 +18,13 @@
  "content_hash": "61cc3995689e2f09",
  "page_hash": "e7d23583b9cf395f",
  "effective_from": "2026-10-21",
- "last_checked": "2026-12-27T07:12:01Z",
+ "last_checked": "2026-12-28T08:06:26Z",
  "last_changed": "2026-12-05T05:18:36Z",
  "last_good_fetch": "2026-12-27T07:12:01Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
+ "stale_since": "2026-12-28T08:06:26Z",
+ "fail_count": 1,
+ "last_error": "table 1: not found on the page (match «^Particulars Less than Rs\\. 1 Crore General»); no rate rows read from the page",
  "warnings": [],
  "skipped": [],
  "row_count": 16,
@@ -48,7 +48,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -69,7 +69,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -90,7 +90,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -111,7 +111,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -132,7 +132,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -153,7 +153,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -174,7 +174,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -195,7 +195,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -216,7 +216,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -237,7 +237,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -258,7 +258,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -279,7 +279,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -300,7 +300,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -321,7 +321,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -342,7 +342,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "tjsb",
@@ -363,7 +363,7 @@
    "fetched_at": "2026-12-05T05:18:36Z",
    "content_hash": "61cc3995689e2f09",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
  "layout": "32e635501288b0c6"
