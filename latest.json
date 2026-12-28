@@ -46,7 +46,7 @@
   "v": 1,
   "kid": "v2",
   "data": {
-   "upi_id": "",
+   "upi_id": "9175233969@aubiz",
    "payee": "Boffin Meta LLP",
    "bank": {
     "holder": "Boffin Meta LLP",
@@ -94,8 +94,8 @@
      "price": 10000
     }
    ],
-   "serial": 202612250449
+   "serial": 202612280742
   },
-  "sig": "ypZK5PvDQIDjg40AGy6GP5HNAEZ0xPPpDVjbuDNxJDN/sPwmVcwHn2dPizTKCUyXQKke2kZyKyBmMkVmHeTMBw=="
+  "sig": "mL9Afo9RgsCMMoMqBpDU6aCwNwEUJZ/McjgYXMeP6ESzqXqobp6pbQ1Yplee+h/1zGa03FgRkVOtrubZu3HuDQ=="
  }
 }
