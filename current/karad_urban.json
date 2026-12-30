@@ -18,13 +18,13 @@
  "content_hash": "951d889acbefc16c",
  "page_hash": "14c9fa680f9b174f",
  "effective_from": "2026-11-01",
- "last_checked": "2026-12-29T08:21:29Z",
+ "last_checked": "2026-12-30T07:55:48Z",
  "last_changed": "2026-12-09T19:56:22Z",
  "last_good_fetch": "2026-12-29T08:21:29Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
+ "stale_since": "2026-12-30T07:55:48Z",
+ "fail_count": 1,
+ "last_error": "regular/general: tenor ranges overlap (7, 45) and (16, 45)",
  "warnings": [],
  "skipped": [
   {
@@ -73,7 +73,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "karad_urban",
@@ -94,7 +94,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "karad_urban",
@@ -115,7 +115,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "karad_urban",
@@ -136,7 +136,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "karad_urban",
@@ -157,7 +157,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "karad_urban",
@@ -178,7 +178,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "karad_urban",
@@ -199,7 +199,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "karad_urban",
@@ -220,7 +220,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "karad_urban",
@@ -241,7 +241,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "karad_urban",
@@ -262,8 +262,14 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "951d889acbefc16c",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
- "layout": "dbd7970bf0884ebe"
+ "layout": "dbd7970bf0884ebe",
+ "held": {
+  "hash": "a5145cbccc6c92af",
+  "days": 1,
+  "first": "2026-12-30",
+  "last": "2026-12-30"
+ }
 }

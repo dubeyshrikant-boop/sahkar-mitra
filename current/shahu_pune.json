@@ -16,17 +16,34 @@
  "scheduled": null,
  "rbi_directions": "",
  "content_hash": "b6e3cb0c8170317a",
- "page_hash": "a477efbe2c9f76cd",
+ "page_hash": "91890982f2a224fd",
  "effective_from": "2026-07-16",
- "last_checked": "2026-12-29T08:21:29Z",
+ "last_checked": "2026-12-30T07:55:48Z",
  "last_changed": "2026-12-09T19:56:22Z",
- "last_good_fetch": "2026-12-27T07:12:01Z",
+ "last_good_fetch": "2026-12-30T07:55:48Z",
  "source_date": "",
- "stale_since": "2026-12-29T08:21:29Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
- "skipped": [],
+ "skipped": [
+  {
+   "tenor_text": "Saving account",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "12 Months 36 Months Bulk Deposite From 1 CR To 3 CR",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "12 Months 36 Months Bulk Deposite From 3 CR To 5 CR",
+   "reason": "excluded by config"
+  },
+  {
+   "tenor_text": "12 Months 36 Months Bulk Deposite Above 5 CR",
+   "reason": "excluded by config"
+  }
+ ],
  "row_count": 21,
  "rows": [
   {
@@ -48,7 +65,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -69,7 +86,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -90,7 +107,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -111,7 +128,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -132,7 +149,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -153,7 +170,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -174,7 +191,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -195,7 +212,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -216,7 +233,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -237,7 +254,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -258,7 +275,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -279,7 +296,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -300,7 +317,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -321,7 +338,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -342,7 +359,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -363,7 +380,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -384,7 +401,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -405,7 +422,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -426,7 +443,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -447,7 +464,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "shahu_pune",
@@ -468,7 +485,7 @@
    "fetched_at": "2026-12-09T19:56:22Z",
    "content_hash": "b6e3cb0c8170317a",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "e6053a37beb26866"

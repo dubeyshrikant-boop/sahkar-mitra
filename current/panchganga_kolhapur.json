@@ -18,28 +18,15 @@
  "content_hash": "180ae3130f61e6b0",
  "page_hash": "cba3d2b1ba76004e",
  "effective_from": "2025-11-24",
- "last_checked": "2026-12-29T08:21:29Z",
+ "last_checked": "2026-12-30T07:55:48Z",
  "last_changed": "2026-12-29T08:21:29Z",
  "last_good_fetch": "2026-12-29T08:21:29Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
+ "stale_since": "2026-12-30T07:55:48Z",
+ "fail_count": 1,
+ "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
  "warnings": [],
- "skipped": [
-  {
-   "tenor_text": "BHAGYASHRI THEV (30 MONTHS) ( MONTHLY / QUARTERLY INTEREST)",
-   "reason": "excluded by config"
-  },
-  {
-   "tenor_text": "KANYARATNA DHANVARDHINI THEV",
-   "reason": "excluded by config"
-  },
-  {
-   "tenor_text": "SAVING DEPOSIT (From 17/05/2021)",
-   "reason": "excluded by config"
-  }
- ],
+ "skipped": [],
  "row_count": 21,
  "rows": [
   {
@@ -61,7 +48,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -82,7 +69,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -103,7 +90,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -124,7 +111,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -145,7 +132,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -166,7 +153,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -187,7 +174,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -208,7 +195,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -229,7 +216,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -250,7 +237,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -271,7 +258,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -292,7 +279,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -313,7 +300,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -334,7 +321,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -355,7 +342,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -376,7 +363,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -397,7 +384,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -418,7 +405,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -439,7 +426,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -460,7 +447,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "panchganga_kolhapur",
@@ -481,7 +468,7 @@
    "fetched_at": "2026-12-29T08:21:29Z",
    "content_hash": "180ae3130f61e6b0",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
  "layout": "515086bd82c0e129"
