@@ -15,16 +15,16 @@
  "multi_state": false,
  "scheduled": true,
  "rbi_directions": "",
- "content_hash": "951d889acbefc16c",
- "page_hash": "14c9fa680f9b174f",
- "effective_from": "2026-11-01",
- "last_checked": "2026-12-30T07:55:48Z",
- "last_changed": "2026-12-09T19:56:22Z",
- "last_good_fetch": "2026-12-29T08:21:29Z",
+ "content_hash": "7b66f03a6b42cd96",
+ "page_hash": "b66d9d339f53a8c2",
+ "effective_from": "2026-12-01",
+ "last_checked": "2026-12-31T07:58:47Z",
+ "last_changed": "2026-12-31T07:58:47Z",
+ "last_good_fetch": "2026-12-31T07:58:47Z",
  "source_date": "",
- "stale_since": "2026-12-30T07:55:48Z",
- "fail_count": 1,
- "last_error": "regular/general: tenor ranges overlap (7, 45) and (16, 45)",
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
  "warnings": [],
  "skipped": [
   {
@@ -52,7 +52,7 @@
    "reason": "excluded by config"
   }
  ],
- "row_count": 10,
+ "row_count": 12,
  "rows": [
   {
    "bank_id": "karad_urban",
@@ -64,16 +64,58 @@
    "amount_min": null,
    "amount_max": 9999999,
    "tenor_min_days": 7,
-   "tenor_max_days": 45,
-   "tenor_text": "7 Days to 45 Days",
+   "tenor_max_days": 14,
+   "tenor_text": "7 Days to 14 Days",
    "rate": 3.5,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
+  },
+  {
+   "bank_id": "karad_urban",
+   "bank_name_mr": "कराड अर्बन को-ऑप. बँक",
+   "bank_type": "ucb",
+   "district": "सातारा",
+   "scheme": "regular",
+   "category": "general",
+   "amount_min": null,
+   "amount_max": 9999999,
+   "tenor_min_days": 15,
+   "tenor_max_days": 15,
+   "tenor_text": "15 Days",
+   "rate": 6.5,
+   "effective_from": "2026-12-01",
+   "source_url": "https://www.karadurban.bank.in/interest-rates",
+   "source_kind": "html",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
+   "read_by": "parser",
+   "status": "published"
+  },
+  {
+   "bank_id": "karad_urban",
+   "bank_name_mr": "कराड अर्बन को-ऑप. बँक",
+   "bank_type": "ucb",
+   "district": "सातारा",
+   "scheme": "regular",
+   "category": "general",
+   "amount_min": null,
+   "amount_max": 9999999,
+   "tenor_min_days": 16,
+   "tenor_max_days": 45,
+   "tenor_text": "16 Days to 45 Days",
+   "rate": 3.5,
+   "effective_from": "2026-12-01",
+   "source_url": "https://www.karadurban.bank.in/interest-rates",
+   "source_kind": "html",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
+   "read_by": "parser",
+   "status": "published"
   },
   {
    "bank_id": "karad_urban",
@@ -88,13 +130,13 @@
    "tenor_max_days": 89,
    "tenor_text": "46 Days to 89 Days",
    "rate": 3.75,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "karad_urban",
@@ -109,13 +151,13 @@
    "tenor_max_days": 135,
    "tenor_text": "90 Days to 135 Days",
    "rate": 4.25,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "karad_urban",
@@ -130,13 +172,13 @@
    "tenor_max_days": 180,
    "tenor_text": "136 Days to 180 Days",
    "rate": 5.0,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "karad_urban",
@@ -151,13 +193,13 @@
    "tenor_max_days": 364,
    "tenor_text": "181 Days to 364 Days",
    "rate": 5.5,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "karad_urban",
@@ -172,13 +214,13 @@
    "tenor_max_days": 456,
    "tenor_text": "365 Days to 15 Months",
    "rate": 6.75,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "karad_urban",
@@ -193,13 +235,13 @@
    "tenor_max_days": 730,
    "tenor_text": "Above 15 Months to 2 Years",
    "rate": 6.5,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "karad_urban",
@@ -214,13 +256,13 @@
    "tenor_max_days": 1095,
    "tenor_text": "Above 2 Years to 3 Years",
    "rate": 7.0,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "karad_urban",
@@ -233,15 +275,15 @@
    "amount_max": 9999999,
    "tenor_min_days": 1096,
    "tenor_max_days": 1825,
-   "tenor_text": "3 Years to 5 Years",
+   "tenor_text": "Above 3 Years to 5 Years",
    "rate": 6.5,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "karad_urban",
@@ -256,20 +298,14 @@
    "tenor_max_days": 3650,
    "tenor_text": "Above 5 Years to 10 Years Complete",
    "rate": 6.5,
-   "effective_from": "2026-11-01",
+   "effective_from": "2026-12-01",
    "source_url": "https://www.karadurban.bank.in/interest-rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T19:56:22Z",
-   "content_hash": "951d889acbefc16c",
+   "fetched_at": "2026-12-31T07:58:47Z",
+   "content_hash": "7b66f03a6b42cd96",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
- "layout": "dbd7970bf0884ebe",
- "held": {
-  "hash": "a5145cbccc6c92af",
-  "days": 1,
-  "first": "2026-12-30",
-  "last": "2026-12-30"
- }
+ "layout": "dbd7970bf0884ebe"
 }
