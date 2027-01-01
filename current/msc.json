@@ -18,13 +18,13 @@
  "content_hash": "eb2a99ae75fe33b1",
  "page_hash": "b2181e19136a742b",
  "effective_from": "2026-12-21",
- "last_checked": "2026-12-31T07:58:47Z",
+ "last_checked": "2027-01-01T08:14:52Z",
  "last_changed": "2026-12-21T07:15:53Z",
  "last_good_fetch": "2026-12-31T07:58:47Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
+ "stale_since": "2027-01-01T08:14:52Z",
+ "fail_count": 1,
+ "last_error": "table layout changed (column headings / number of columns) since the last good read — held for a look (REV-15-L7-15)",
  "warnings": [],
  "skipped": [
   {
@@ -57,7 +57,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -78,7 +78,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -99,7 +99,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -120,7 +120,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -141,7 +141,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -162,7 +162,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -183,7 +183,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -204,7 +204,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -225,7 +225,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -246,7 +246,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -267,7 +267,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -288,7 +288,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -309,7 +309,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -330,7 +330,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -351,7 +351,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -372,7 +372,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -393,7 +393,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -414,7 +414,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -435,7 +435,7 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "msc",
@@ -456,8 +456,14 @@
    "fetched_at": "2026-12-21T07:15:53Z",
    "content_hash": "eb2a99ae75fe33b1",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
- "layout": "c75c6639be91fd84"
+ "layout": "c75c6639be91fd84",
+ "held": {
+  "hash": "f3151b8739e33c81",
+  "days": 1,
+  "first": "2027-01-01",
+  "last": "2027-01-01"
+ }
 }

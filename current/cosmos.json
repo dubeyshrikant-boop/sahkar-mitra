@@ -18,14 +18,16 @@
  "content_hash": "3b5718972455e6db",
  "page_hash": "1bc56a13a27b5646",
  "effective_from": "2026-12-31",
- "last_checked": "2026-12-31T07:58:47Z",
+ "last_checked": "2027-01-01T08:14:52Z",
  "last_changed": "2026-12-31T07:58:47Z",
  "last_good_fetch": "2026-12-31T07:58:47Z",
  "source_date": "",
- "stale_since": "",
- "fail_count": 0,
- "last_error": "",
- "warnings": [],
+ "stale_since": "2027-01-01T08:14:52Z",
+ "fail_count": 1,
+ "last_error": "9 months to less than 12 months (general): big change 6.15 → 7.0",
+ "warnings": [
+  "senior: no rate printed for 189–189 days"
+ ],
  "skipped": [],
  "row_count": 29,
  "rows": [
@@ -48,7 +50,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -69,7 +71,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -90,7 +92,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -111,7 +113,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -132,7 +134,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -153,7 +155,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -174,7 +176,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -195,7 +197,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -216,7 +218,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -237,7 +239,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -258,7 +260,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -279,7 +281,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -300,7 +302,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -321,7 +323,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -342,7 +344,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -363,7 +365,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -384,7 +386,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -405,7 +407,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -426,7 +428,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -447,7 +449,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -468,7 +470,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -489,7 +491,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -510,7 +512,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -531,7 +533,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -552,7 +554,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -573,7 +575,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -594,7 +596,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -615,7 +617,7 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   },
   {
    "bank_id": "cosmos",
@@ -636,8 +638,14 @@
    "fetched_at": "2026-12-31T07:58:47Z",
    "content_hash": "3b5718972455e6db",
    "read_by": "parser",
-   "status": "published"
+   "status": "stale"
   }
  ],
- "layout": "9f2af5cb327c6625"
+ "layout": "9f2af5cb327c6625",
+ "held": {
+  "hash": "67d4ef4f55b4deb6",
+  "days": 1,
+  "first": "2027-01-01",
+  "last": "2027-01-01"
+ }
 }

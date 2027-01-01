@@ -1,7 +1,7 @@
 {
  "bank_id": "nzspks_nashik",
  "effective_from": "2026-08-01",
- "first_seen": "2026-12-09T20:37:31Z",
+ "first_seen": "2027-01-01T08:14:52Z",
  "content_hash": "3f9865558c3b7512",
  "source_url": "https://nzspks.bank.in/rates",
  "rows": [
@@ -21,7 +21,7 @@
    "effective_from": "2026-08-01",
    "source_url": "https://nzspks.bank.in/rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T20:37:31Z",
+   "fetched_at": "2027-01-01T08:14:52Z",
    "content_hash": "3f9865558c3b7512",
    "read_by": "parser",
    "status": "published"
@@ -42,7 +42,7 @@
    "effective_from": "2026-08-01",
    "source_url": "https://nzspks.bank.in/rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T20:37:31Z",
+   "fetched_at": "2027-01-01T08:14:52Z",
    "content_hash": "3f9865558c3b7512",
    "read_by": "parser",
    "status": "published"
@@ -63,7 +63,7 @@
    "effective_from": "2026-08-01",
    "source_url": "https://nzspks.bank.in/rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T20:37:31Z",
+   "fetched_at": "2027-01-01T08:14:52Z",
    "content_hash": "3f9865558c3b7512",
    "read_by": "parser",
    "status": "published"
@@ -84,7 +84,7 @@
    "effective_from": "2026-08-01",
    "source_url": "https://nzspks.bank.in/rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T20:37:31Z",
+   "fetched_at": "2027-01-01T08:14:52Z",
    "content_hash": "3f9865558c3b7512",
    "read_by": "parser",
    "status": "published"
@@ -105,7 +105,7 @@
    "effective_from": "2026-08-01",
    "source_url": "https://nzspks.bank.in/rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T20:37:31Z",
+   "fetched_at": "2027-01-01T08:14:52Z",
    "content_hash": "3f9865558c3b7512",
    "read_by": "parser",
    "status": "published"
@@ -126,7 +126,7 @@
    "effective_from": "2026-08-01",
    "source_url": "https://nzspks.bank.in/rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T20:37:31Z",
+   "fetched_at": "2027-01-01T08:14:52Z",
    "content_hash": "3f9865558c3b7512",
    "read_by": "parser",
    "status": "published"
@@ -147,7 +147,7 @@
    "effective_from": "2026-08-01",
    "source_url": "https://nzspks.bank.in/rates",
    "source_kind": "html",
-   "fetched_at": "2026-12-09T20:37:31Z",
+   "fetched_at": "2027-01-01T08:14:52Z",
    "content_hash": "3f9865558c3b7512",
    "read_by": "parser",
    "status": "published"
