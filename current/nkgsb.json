@@ -15,17 +15,20 @@
  "multi_state": false,
  "scheduled": true,
  "rbi_directions": "",
- "content_hash": "bdefb84ee9b7689a",
- "page_hash": "60615d62096d1732",
- "effective_from": "2026-12-03",
- "last_checked": "2027-01-01T08:14:52Z",
- "last_changed": "2026-12-05T05:18:36Z",
- "last_good_fetch": "2026-12-31T07:58:47Z",
+ "content_hash": "3afdf66f79227be4",
+ "page_hash": "ef2bebd3ce127f84",
+ "effective_from": "2027-01-01",
+ "last_checked": "2027-01-02T07:44:50Z",
+ "last_changed": "2027-01-02T07:44:50Z",
+ "last_good_fetch": "2027-01-02T07:44:50Z",
  "source_date": "",
- "stale_since": "2027-01-01T08:14:52Z",
- "fail_count": 1,
- "last_error": "fetch failed: robots.txt unreachable: ConnectTimeout",
- "warnings": [],
+ "stale_since": "",
+ "fail_count": 0,
+ "last_error": "",
+ "warnings": [
+  "general: no rate printed for 731–759 days",
+  "senior: no rate printed for 731–759 days"
+ ],
  "skipped": [],
  "row_count": 24,
  "rows": [
@@ -42,13 +45,13 @@
    "tenor_max_days": 44,
    "tenor_text": "7 days - 44 days",
    "rate": 2.75,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -63,13 +66,13 @@
    "tenor_max_days": 90,
    "tenor_text": "45 days - 90 days",
    "rate": 4.0,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -84,13 +87,13 @@
    "tenor_max_days": 180,
    "tenor_text": "91 days - 180 days",
    "rate": 4.75,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -105,13 +108,13 @@
    "tenor_max_days": 364,
    "tenor_text": "181 days - 364 days",
    "rate": 5.75,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -126,13 +129,13 @@
    "tenor_max_days": 455,
    "tenor_text": "12 months - less than 15 months",
    "rate": 6.4,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -146,14 +149,14 @@
    "tenor_min_days": 456,
    "tenor_max_days": 456,
    "tenor_text": "15 months",
-   "rate": 7.3,
-   "effective_from": "2026-12-03",
+   "rate": 7.5,
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -168,13 +171,13 @@
    "tenor_max_days": 486,
    "tenor_text": "15 months 01 day – less than 16 months",
    "rate": 7.0,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -189,13 +192,13 @@
    "tenor_max_days": 730,
    "tenor_text": "16 months - 24 months",
    "rate": 6.8,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -210,13 +213,13 @@
    "tenor_max_days": 1095,
    "tenor_text": "25 months - 36 months",
    "rate": 6.65,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -231,13 +234,13 @@
    "tenor_max_days": 1825,
    "tenor_text": "Above 3 years - upto 5 years",
    "rate": 6.6,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -252,13 +255,13 @@
    "tenor_max_days": 2555,
    "tenor_text": "Above 5 years - upto 7 years",
    "rate": 6.4,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -273,13 +276,13 @@
    "tenor_max_days": 3650,
    "tenor_text": "Above 7 years - upto 10 years",
    "rate": 6.4,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -294,13 +297,13 @@
    "tenor_max_days": 44,
    "tenor_text": "7 days - 44 days",
    "rate": 3.0,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -315,13 +318,13 @@
    "tenor_max_days": 90,
    "tenor_text": "45 days - 90 days",
    "rate": 4.5,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -336,13 +339,13 @@
    "tenor_max_days": 180,
    "tenor_text": "91 days - 180 days",
    "rate": 5.25,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -357,13 +360,13 @@
    "tenor_max_days": 364,
    "tenor_text": "181 days - 364 days",
    "rate": 6.0,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -378,13 +381,13 @@
    "tenor_max_days": 455,
    "tenor_text": "12 months - less than 15 months",
    "rate": 7.0,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -398,14 +401,14 @@
    "tenor_min_days": 456,
    "tenor_max_days": 456,
    "tenor_text": "15 months",
-   "rate": 7.75,
-   "effective_from": "2026-12-03",
+   "rate": 8.0,
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -420,13 +423,13 @@
    "tenor_max_days": 486,
    "tenor_text": "15 months 01 day – less than 16 months",
    "rate": 7.3,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -441,13 +444,13 @@
    "tenor_max_days": 730,
    "tenor_text": "16 months - 24 months",
    "rate": 7.2,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -462,13 +465,13 @@
    "tenor_max_days": 1095,
    "tenor_text": "25 months - 36 months",
    "rate": 7.15,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -483,13 +486,13 @@
    "tenor_max_days": 1825,
    "tenor_text": "Above 3 years - upto 5 years",
    "rate": 7.1,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -504,13 +507,13 @@
    "tenor_max_days": 2555,
    "tenor_text": "Above 5 years - upto 7 years",
    "rate": 6.75,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   },
   {
    "bank_id": "nkgsb",
@@ -525,13 +528,13 @@
    "tenor_max_days": 3650,
    "tenor_text": "Above 7 years - upto 10 years",
    "rate": 6.75,
-   "effective_from": "2026-12-03",
+   "effective_from": "2027-01-01",
    "source_url": "https://nkgsb.bank.in/term-deposit.php",
    "source_kind": "html",
-   "fetched_at": "2026-12-05T05:18:36Z",
-   "content_hash": "bdefb84ee9b7689a",
+   "fetched_at": "2027-01-02T07:44:50Z",
+   "content_hash": "3afdf66f79227be4",
    "read_by": "parser",
-   "status": "stale"
+   "status": "published"
   }
  ],
  "layout": "8b321931edf67450"

@@ -18,12 +18,12 @@
  "content_hash": "8e215dbbd9707d26",
  "page_hash": "f551918373aa8e24",
  "effective_from": "2026-12-18",
- "last_checked": "2027-01-01T08:14:52Z",
+ "last_checked": "2027-01-02T07:44:50Z",
  "last_changed": "2026-12-19T06:11:08Z",
  "last_good_fetch": "2026-12-31T07:58:47Z",
  "source_date": "",
  "stale_since": "2027-01-01T08:14:52Z",
- "fail_count": 1,
+ "fail_count": 2,
  "last_error": "7 days to 45 days (general): big change 3.0 → 5.0; 46 days to 90 days (general): big change 4.0 → 5.5; 91 days to 180 days (general): big change 4.5 → 6.0; 7 days to 45 days (senior): big change 3.25 → 5.25; 46 days to 90 days (senior): big change 4.5 → 6.0; 91 days to 180 days (senior): big change 5.0 → 6.5",
  "warnings": [],
  "skipped": [
@@ -395,8 +395,8 @@
  "layout": "61a8382731686763",
  "held": {
   "hash": "eb1865bd36391ba9",
-  "days": 1,
+  "days": 2,
   "first": "2027-01-01",
-  "last": "2027-01-01"
+  "last": "2027-01-02"
  }
 }
